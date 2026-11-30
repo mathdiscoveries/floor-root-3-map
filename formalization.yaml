@@ -1,0 +1,657 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map"
+  description: >-
+    Studies the floor-sqrt(3) halving map T(n) = n/2 (even) and T(n) = floor(n*sqrt(3)) (odd) on positive integers, where an odd step followed by halving contracts by sqrt(3)/2 < 1. Around the open conjecture that every n >= 1 reaches 1, proves unconditionally in pure-kernel Lean 4.35 + Mathlib: (1) double-odd identity T(T(n)) in {3n - 1, 3n - 2}; (2) no non-trivial all-odd orbit and base-3 odd-run bound k < log_3(4a) + 1; (3) at most 4 consecutive (3v - 1)-halving blocks, sharp and minimal at v = 1,793; (4) global convergence to the unique cycle {1} for the companion floor-sqrt(2) map F; (5) cycle-product and logarithmic inequalities for any cycle C != {1}; and (6) convergence for 1 <= n <= 29,697, worked orbits, sibling rounding cycles (T_ceil3, T_round3), unconditional cycle exclusion L < 1,192, and conditional lower bound L >= 398,655 for n_min >= 5.07 * 10^9, with (222,404, 176,251) surviving Prop. 5 at n_min = 1.2 * 10^10. Covers 6/6 proved main results (144 compared theorems, 0 sorry, 0 native_decide); Conjecture 7 stays open. Unrefereed. https://mathdiscoveries.org/results/floor-root-3-map
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.DS"]
+  msc2020: ["11B83", "11A63", "11Y55", "37P99", "68V20"]
+
+sources:
+  - title: "Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/floor-root-3-map"
+    type: paper
+    location: "https://mathdiscoveries.org/results/floor-root-3-map"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion version 3 preprint. Covers all 6/6 proved main results and all 6/6 proved
+      abstract claims unconditionally in pure-kernel Lean 4 with zero external certificates
+      (144 compared theorems in this repository; 163/163 audited public declarations in the
+      companion verification archive). Conjecture 7 (global convergence of every n >= 1 to
+      the fixed point 1) remains explicitly open. Generated and checked by AI research
+      systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed
+      the proof.
+
+status:
+  scope: >-
+    All 144 compared theorems in comparator.json (and all FloorRoot3Map modules in this
+    repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry, zero
+    native_decide, and only standard axioms [propext, Classical.choice, Quot.sound]; all 163/163
+    public declarations of the companion manuscript snapshot are axiom-audited in the
+    downloadable verification archive at mathdiscoveries.org. sorry_count does not count the
+    sorry bodies of the statements in Challenge.lean, which Solution.lean proves. Conjecture 7
+    remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI research systems produced the proofs and Lean 4.35 formalization; an independent cross-family OpenAI audit verified statement fidelity against the Google formalizer across all 6 proved main results, the abstract inventory, and the companion manuscript."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization covering structural irrationality and ternary-expansion odd-run bounds, exact 4-block cutoff at v = 1,793, companion floor-sqrt(2) global convergence, cycle-product inequalities, exhaustive convergence sweep for 1 <= n <= 29,697, sibling rounding cycles, unconditional cycle exclusion L < 1,192, and conditional lower bound L >= 398,655 for n_min >= 5.07 * 10^9."
+  spend_usd: "not tracked"
+  notes: "AI research systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on any of the 6 proved main results or 6 proved abstract claims (zero external certificates; Conjecture 7 on global convergence to 1 remains explicitly open)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems directed by Tyler B. Hughes"
+  notes: >-
+    All 6/6 Lean-proved main results passed an independent blind read-only cross-family OpenAI
+    statement-fidelity audit (against the Google formalizer) covering every theorem, proposition,
+    abstract claim, and the full 163-declaration axiom transcript, plus Palomar Comparator
+    verification across all 144 compared theorems. No human mathematician has yet refereed
+    the proof.
+
+alignment:
+  namespace: "FloorRoot3MapChallenge"
+  statements:
+    - source: "T_even"
+      lean: "FloorRoot3MapChallenge.T_even"
+      module: "Solution"
+      status: proved
+    - source: "T_odd"
+      lean: "FloorRoot3MapChallenge.T_odd"
+      module: "Solution"
+      status: proved
+    - source: "F_even"
+      lean: "FloorRoot3MapChallenge.F_even"
+      module: "Solution"
+      status: proved
+    - source: "F_odd"
+      lean: "FloorRoot3MapChallenge.F_odd"
+      module: "Solution"
+      status: proved
+    - source: "natSqrt_eq_of_bounds"
+      lean: "FloorRoot3MapChallenge.natSqrt_eq_of_bounds"
+      module: "Solution"
+      status: proved
+    - source: "T_zero"
+      lean: "FloorRoot3MapChallenge.T_zero"
+      module: "Solution"
+      status: proved
+    - source: "T_one"
+      lean: "FloorRoot3MapChallenge.T_one"
+      module: "Solution"
+      status: proved
+    - source: "T_iterate_one"
+      lean: "FloorRoot3MapChallenge.T_iterate_one"
+      module: "Solution"
+      status: proved
+    - source: "F_zero"
+      lean: "FloorRoot3MapChallenge.F_zero"
+      module: "Solution"
+      status: proved
+    - source: "F_one"
+      lean: "FloorRoot3MapChallenge.F_one"
+      module: "Solution"
+      status: proved
+    - source: "F_iterate_one"
+      lean: "FloorRoot3MapChallenge.F_iterate_one"
+      module: "Solution"
+      status: proved
+    - source: "T_pos"
+      lean: "FloorRoot3MapChallenge.T_pos"
+      module: "Solution"
+      status: proved
+    - source: "T_iterate_pos"
+      lean: "FloorRoot3MapChallenge.T_iterate_pos"
+      module: "Solution"
+      status: proved
+    - source: "F_pos"
+      lean: "FloorRoot3MapChallenge.F_pos"
+      module: "Solution"
+      status: proved
+    - source: "T_gt_of_odd"
+      lean: "FloorRoot3MapChallenge.T_gt_of_odd"
+      module: "Solution"
+      status: proved
+    - source: "T_ge_of_odd"
+      lean: "FloorRoot3MapChallenge.T_ge_of_odd"
+      module: "Solution"
+      status: proved
+    - source: "T_lt_two_mul_of_odd"
+      lean: "FloorRoot3MapChallenge.T_lt_two_mul_of_odd"
+      module: "Solution"
+      status: proved
+    - source: "F_lt_two_mul_of_odd"
+      lean: "FloorRoot3MapChallenge.F_lt_two_mul_of_odd"
+      module: "Solution"
+      status: proved
+    - source: "irrational_sqrt_three"
+      lean: "FloorRoot3MapChallenge.irrational_sqrt_three"
+      module: "Solution"
+      status: proved
+    - source: "irrational_sqrt_two"
+      lean: "FloorRoot3MapChallenge.irrational_sqrt_two"
+      module: "Solution"
+      status: proved
+    - source: "not_sq_three_mul_sq"
+      lean: "FloorRoot3MapChallenge.not_sq_three_mul_sq"
+      module: "Solution"
+      status: proved
+    - source: "not_sq_two_mul_sq"
+      lean: "FloorRoot3MapChallenge.not_sq_two_mul_sq"
+      module: "Solution"
+      status: proved
+    - source: "not_int_mul_sqrt_three"
+      lean: "FloorRoot3MapChallenge.not_int_mul_sqrt_three"
+      module: "Solution"
+      status: proved
+    - source: "not_int_mul_sqrt_two"
+      lean: "FloorRoot3MapChallenge.not_int_mul_sqrt_two"
+      module: "Solution"
+      status: proved
+    - source: "natSqrt_mul_sq_eq_floor"
+      lean: "FloorRoot3MapChallenge.natSqrt_mul_sq_eq_floor"
+      module: "Solution"
+      status: proved
+    - source: "natSqrt_three_mul_sq_eq_floor"
+      lean: "FloorRoot3MapChallenge.natSqrt_three_mul_sq_eq_floor"
+      module: "Solution"
+      status: proved
+    - source: "natSqrt_two_mul_sq_eq_floor"
+      lean: "FloorRoot3MapChallenge.natSqrt_two_mul_sq_eq_floor"
+      module: "Solution"
+      status: proved
+    - source: "T_odd_eq_floor"
+      lean: "FloorRoot3MapChallenge.T_odd_eq_floor"
+      module: "Solution"
+      status: proved
+    - source: "F_odd_eq_floor"
+      lean: "FloorRoot3MapChallenge.F_odd_eq_floor"
+      module: "Solution"
+      status: proved
+    - source: "T_ceil3_odd_eq_ceil"
+      lean: "FloorRoot3MapChallenge.T_ceil3_odd_eq_ceil"
+      module: "Solution"
+      status: proved
+    - source: "T_odd_add_fract"
+      lean: "FloorRoot3MapChallenge.T_odd_add_fract"
+      module: "Solution"
+      status: proved
+    - source: "F_odd_add_fract"
+      lean: "FloorRoot3MapChallenge.F_odd_add_fract"
+      module: "Solution"
+      status: proved
+    - source: "fract_mul_sqrt_three_pos"
+      lean: "FloorRoot3MapChallenge.fract_mul_sqrt_three_pos"
+      module: "Solution"
+      status: proved
+    - source: "fract_mul_sqrt_two_pos"
+      lean: "FloorRoot3MapChallenge.fract_mul_sqrt_two_pos"
+      module: "Solution"
+      status: proved
+    - source: "fract_mul_sqrt_three_ne_inv"
+      lean: "FloorRoot3MapChallenge.fract_mul_sqrt_three_ne_inv"
+      module: "Solution"
+      status: proved
+    - source: "fract_mul_sqrt_two_ne_inv"
+      lean: "FloorRoot3MapChallenge.fract_mul_sqrt_two_ne_inv"
+      module: "Solution"
+      status: proved
+    - source: "distToInt_nonneg"
+      lean: "FloorRoot3MapChallenge.distToInt_nonneg"
+      module: "Solution"
+      status: proved
+    - source: "distToInt_le_half"
+      lean: "FloorRoot3MapChallenge.distToInt_le_half"
+      module: "Solution"
+      status: proved
+    - source: "distToInt_le_abs_sub"
+      lean: "FloorRoot3MapChallenge.distToInt_le_abs_sub"
+      module: "Solution"
+      status: proved
+    - source: "exists_nearest_int"
+      lean: "FloorRoot3MapChallenge.exists_nearest_int"
+      module: "Solution"
+      status: proved
+    - source: "ternaryDigit0_lt_three"
+      lean: "FloorRoot3MapChallenge.ternaryDigit0_lt_three"
+      module: "Solution"
+      status: proved
+    - source: "ternaryDigit_lt_three"
+      lean: "FloorRoot3MapChallenge.ternaryDigit_lt_three"
+      module: "Solution"
+      status: proved
+    - source: "fract_three_mul_eq"
+      lean: "FloorRoot3MapChallenge.fract_three_mul_eq"
+      module: "Solution"
+      status: proved
+    - source: "fract_three_pow_succ"
+      lean: "FloorRoot3MapChallenge.fract_three_pow_succ"
+      module: "Solution"
+      status: proved
+    - source: "fract_three_pow_step"
+      lean: "FloorRoot3MapChallenge.fract_three_pow_step"
+      module: "Solution"
+      status: proved
+    - source: "fract_eq_sum_ternaryDigits_add"
+      lean: "FloorRoot3MapChallenge.fract_eq_sum_ternaryDigits_add"
+      module: "Solution"
+      status: proved
+    - source: "fract_three_pow_eq_sum_add"
+      lean: "FloorRoot3MapChallenge.fract_three_pow_eq_sum_add"
+      module: "Solution"
+      status: proved
+    - source: "hasSum_ternaryDigits"
+      lean: "FloorRoot3MapChallenge.hasSum_ternaryDigits"
+      module: "Solution"
+      status: proved
+    - source: "isCycle_singleton_one_T"
+      lean: "FloorRoot3MapChallenge.isCycle_singleton_one_T"
+      module: "Solution"
+      status: proved
+    - source: "isCycle_singleton_one_F"
+      lean: "FloorRoot3MapChallenge.isCycle_singleton_one_F"
+      module: "Solution"
+      status: proved
+    - source: "isCycle_iterate_mem"
+      lean: "FloorRoot3MapChallenge.isCycle_iterate_mem"
+      module: "Solution"
+      status: proved
+    - source: "isCycle_surjOn"
+      lean: "FloorRoot3MapChallenge.isCycle_surjOn"
+      module: "Solution"
+      status: proved
+    - source: "isCycle_bijOn"
+      lean: "FloorRoot3MapChallenge.isCycle_bijOn"
+      module: "Solution"
+      status: proved
+    - source: "isCycle_eq_singleton_one_of_reaches_one"
+      lean: "FloorRoot3MapChallenge.isCycle_eq_singleton_one_of_reaches_one"
+      module: "Solution"
+      status: proved
+    - source: "thm_double_odd"
+      lean: "FloorRoot3MapChallenge.thm_double_odd"
+      module: "Solution"
+      status: proved
+    - source: "T_T_eq_three_mul_sub_one_iff"
+      lean: "FloorRoot3MapChallenge.T_T_eq_three_mul_sub_one_iff"
+      module: "Solution"
+      status: proved
+    - source: "T_T_eq_three_mul_sub_two_iff"
+      lean: "FloorRoot3MapChallenge.T_T_eq_three_mul_sub_two_iff"
+      module: "Solution"
+      status: proved
+    - source: "T_T_mem_pair"
+      lean: "FloorRoot3MapChallenge.T_T_mem_pair"
+      module: "Solution"
+      status: proved
+    - source: "fract_lt_inv_sqrt_three_iff_sq"
+      lean: "FloorRoot3MapChallenge.fract_lt_inv_sqrt_three_iff_sq"
+      module: "Solution"
+      status: proved
+    - source: "three_mul_sub_one_even"
+      lean: "FloorRoot3MapChallenge.three_mul_sub_one_even"
+      module: "Solution"
+      status: proved
+    - source: "three_mul_sub_two_odd"
+      lean: "FloorRoot3MapChallenge.three_mul_sub_two_odd"
+      module: "Solution"
+      status: proved
+    - source: "T_three_mul_sub_one"
+      lean: "FloorRoot3MapChallenge.T_three_mul_sub_one"
+      module: "Solution"
+      status: proved
+    - source: "T_T_eq_three_mul_sub_two_of_odd"
+      lean: "FloorRoot3MapChallenge.T_T_eq_three_mul_sub_two_of_odd"
+      module: "Solution"
+      status: proved
+    - source: "oddRun_even_index_eq"
+      lean: "FloorRoot3MapChallenge.oddRun_even_index_eq"
+      module: "Solution"
+      status: proved
+    - source: "oddRun_fract_window"
+      lean: "FloorRoot3MapChallenge.oddRun_fract_window"
+      module: "Solution"
+      status: proved
+    - source: "oddRun_ternary_digits"
+      lean: "FloorRoot3MapChallenge.oddRun_ternary_digits"
+      module: "Solution"
+      status: proved
+    - source: "inv_four_mul_lt_distToInt_sqrt_three"
+      lean: "FloorRoot3MapChallenge.inv_four_mul_lt_distToInt_sqrt_three"
+      module: "Solution"
+      status: proved
+    - source: "oddRun_bound"
+      lean: "FloorRoot3MapChallenge.oddRun_bound"
+      module: "Solution"
+      status: proved
+    - source: "thm_no_all_odd_of_gt_one"
+      lean: "FloorRoot3MapChallenge.thm_no_all_odd_of_gt_one"
+      module: "Solution"
+      status: proved
+    - source: "thm_no_all_odd"
+      lean: "FloorRoot3MapChallenge.thm_no_all_odd"
+      module: "Solution"
+      status: proved
+    - source: "T_three_of_isBlock"
+      lean: "FloorRoot3MapChallenge.T_three_of_isBlock"
+      module: "Solution"
+      status: proved
+    - source: "T_three_mul_of_hasConsecutiveBlocks"
+      lean: "FloorRoot3MapChallenge.T_three_mul_of_hasConsecutiveBlocks"
+      module: "Solution"
+      status: proved
+    - source: "blockU_neg"
+      lean: "FloorRoot3MapChallenge.blockU_neg"
+      module: "Solution"
+      status: proved
+    - source: "blockL_neg"
+      lean: "FloorRoot3MapChallenge.blockL_neg"
+      module: "Solution"
+      status: proved
+    - source: "blockL_div_blockU"
+      lean: "FloorRoot3MapChallenge.blockL_div_blockU"
+      module: "Solution"
+      status: proved
+    - source: "block_ratio_bracket"
+      lean: "FloorRoot3MapChallenge.block_ratio_bracket"
+      module: "Solution"
+      status: proved
+    - source: "blockShift_step"
+      lean: "FloorRoot3MapChallenge.blockShift_step"
+      module: "Solution"
+      status: proved
+    - source: "not_hasConsecutiveBlocks_five"
+      lean: "FloorRoot3MapChallenge.not_hasConsecutiveBlocks_five"
+      module: "Solution"
+      status: proved
+    - source: "thm_block_bound"
+      lean: "FloorRoot3MapChallenge.thm_block_bound"
+      module: "Solution"
+      status: proved
+    - source: "block_chain_1793"
+      lean: "FloorRoot3MapChallenge.block_chain_1793"
+      module: "Solution"
+      status: proved
+    - source: "orbit_block_chain_1793"
+      lean: "FloorRoot3MapChallenge.orbit_block_chain_1793"
+      module: "Solution"
+      status: proved
+    - source: "least_four_blocks_is_1793"
+      lean: "FloorRoot3MapChallenge.least_four_blocks_is_1793"
+      module: "Solution"
+      status: proved
+    - source: "least_block_starts"
+      lean: "FloorRoot3MapChallenge.least_block_starts"
+      module: "Solution"
+      status: proved
+    - source: "F_double_odd"
+      lean: "FloorRoot3MapChallenge.F_double_odd"
+      module: "Solution"
+      status: proved
+    - source: "F_iterate_two_pow_mul"
+      lean: "FloorRoot3MapChallenge.F_iterate_two_pow_mul"
+      module: "Solution"
+      status: proved
+    - source: "thm_sqrt2_odd_descends"
+      lean: "FloorRoot3MapChallenge.thm_sqrt2_odd_descends"
+      module: "Solution"
+      status: proved
+    - source: "thm_sqrt2_descent"
+      lean: "FloorRoot3MapChallenge.thm_sqrt2_descent"
+      module: "Solution"
+      status: proved
+    - source: "thm_sqrt2_unique_cycle"
+      lean: "FloorRoot3MapChallenge.thm_sqrt2_unique_cycle"
+      module: "Solution"
+      status: proved
+    - source: "cycleOdd_disjoint_cycleEven"
+      lean: "FloorRoot3MapChallenge.cycleOdd_disjoint_cycleEven"
+      module: "Solution"
+      status: proved
+    - source: "cycleOdd_union_cycleEven"
+      lean: "FloorRoot3MapChallenge.cycleOdd_union_cycleEven"
+      module: "Solution"
+      status: proved
+    - source: "cycleOddCount_add_cycleEvenCount"
+      lean: "FloorRoot3MapChallenge.cycleOddCount_add_cycleEvenCount"
+      module: "Solution"
+      status: proved
+    - source: "cycle_min_ge_three_and_odd"
+      lean: "FloorRoot3MapChallenge.cycle_min_ge_three_and_odd"
+      module: "Solution"
+      status: proved
+    - source: "cycle_odd_even_pos"
+      lean: "FloorRoot3MapChallenge.cycle_odd_even_pos"
+      module: "Solution"
+      status: proved
+    - source: "cycle_prod_T_eq"
+      lean: "FloorRoot3MapChallenge.cycle_prod_T_eq"
+      module: "Solution"
+      status: proved
+    - source: "cycle_prod_ratio_eq_one"
+      lean: "FloorRoot3MapChallenge.cycle_prod_ratio_eq_one"
+      module: "Solution"
+      status: proved
+    - source: "cycle_prod_factorization"
+      lean: "FloorRoot3MapChallenge.cycle_prod_factorization"
+      module: "Solution"
+      status: proved
+    - source: "cycle_ratio_bracket"
+      lean: "FloorRoot3MapChallenge.cycle_ratio_bracket"
+      module: "Solution"
+      status: proved
+    - source: "neg_log_one_sub_lt"
+      lean: "FloorRoot3MapChallenge.neg_log_one_sub_lt"
+      module: "Solution"
+      status: proved
+    - source: "prop_cycle_ineq"
+      lean: "FloorRoot3MapChallenge.prop_cycle_ineq"
+      module: "Solution"
+      status: proved
+    - source: "prop_cycle_ineq_log3"
+      lean: "FloorRoot3MapChallenge.prop_cycle_ineq_log3"
+      module: "Solution"
+      status: proved
+    - source: "odd_descends_le_29697"
+      lean: "FloorRoot3MapChallenge.odd_descends_le_29697"
+      module: "Solution"
+      status: proved
+    - source: "reaches_one_le_29697"
+      lean: "FloorRoot3MapChallenge.reaches_one_le_29697"
+      module: "Solution"
+      status: proved
+    - source: "reaches_one_le_29309"
+      lean: "FloorRoot3MapChallenge.reaches_one_le_29309"
+      module: "Solution"
+      status: proved
+    - source: "worked_orbit_7"
+      lean: "FloorRoot3MapChallenge.worked_orbit_7"
+      module: "Solution"
+      status: proved
+    - source: "worked_orbit_11"
+      lean: "FloorRoot3MapChallenge.worked_orbit_11"
+      module: "Solution"
+      status: proved
+    - source: "worked_orbit_9"
+      lean: "FloorRoot3MapChallenge.worked_orbit_9"
+      module: "Solution"
+      status: proved
+    - source: "worked_orbit_17"
+      lean: "FloorRoot3MapChallenge.worked_orbit_17"
+      module: "Solution"
+      status: proved
+    - source: "worked_orbit_27"
+      lean: "FloorRoot3MapChallenge.worked_orbit_27"
+      module: "Solution"
+      status: proved
+    - source: "worked_orbit_31"
+      lean: "FloorRoot3MapChallenge.worked_orbit_31"
+      module: "Solution"
+      status: proved
+    - source: "small_starts_le_40"
+      lean: "FloorRoot3MapChallenge.small_starts_le_40"
+      module: "Solution"
+      status: proved
+    - source: "companion_F_orbit_11"
+      lean: "FloorRoot3MapChallenge.companion_F_orbit_11"
+      module: "Solution"
+      status: proved
+    - source: "sibling_ceil3_cycles"
+      lean: "FloorRoot3MapChallenge.sibling_ceil3_cycles"
+      module: "Solution"
+      status: proved
+    - source: "sibling_round3_cycles"
+      lean: "FloorRoot3MapChallenge.sibling_round3_cycles"
+      module: "Solution"
+      status: proved
+    - source: "log_one_add_div_one_sub_bounds"
+      lean: "FloorRoot3MapChallenge.log_one_add_div_one_sub_bounds"
+      module: "Solution"
+      status: proved
+    - source: "log_two_bounds"
+      lean: "FloorRoot3MapChallenge.log_two_bounds"
+      module: "Solution"
+      status: proved
+    - source: "log_three_bounds"
+      lean: "FloorRoot3MapChallenge.log_three_bounds"
+      module: "Solution"
+      status: proved
+    - source: "sqrt_three_bounds"
+      lean: "FloorRoot3MapChallenge.sqrt_three_bounds"
+      module: "Solution"
+      status: proved
+    - source: "farey_le_of_sum_lt"
+      lean: "FloorRoot3MapChallenge.farey_le_of_sum_lt"
+      module: "Solution"
+      status: proved
+    - source: "cycle_min_le_29309_of_card_lt_1192"
+      lean: "FloorRoot3MapChallenge.cycle_min_le_29309_of_card_lt_1192"
+      module: "Solution"
+      status: proved
+    - source: "no_nontrivial_cycle_lt_1192"
+      lean: "FloorRoot3MapChallenge.no_nontrivial_cycle_lt_1192"
+      module: "Solution"
+      status: proved
+    - source: "no_nontrivial_cycle_le_400"
+      lean: "FloorRoot3MapChallenge.no_nontrivial_cycle_le_400"
+      module: "Solution"
+      status: proved
+    - source: "cycle_min_lt_507e7_of_card_lt_398655"
+      lean: "FloorRoot3MapChallenge.cycle_min_lt_507e7_of_card_lt_398655"
+      module: "Solution"
+      status: proved
+    - source: "conditional_cycle_length_ge_398655"
+      lean: "FloorRoot3MapChallenge.conditional_cycle_length_ge_398655"
+      module: "Solution"
+      status: proved
+    - source: "pair_222404_176251_survives_prop5"
+      lean: "FloorRoot3MapChallenge.pair_222404_176251_survives_prop5"
+      module: "Solution"
+      status: proved
+    - source: "main_double_odd"
+      lean: "FloorRoot3MapChallenge.main_double_odd"
+      module: "Solution"
+      status: proved
+    - source: "main_no_all_odd"
+      lean: "FloorRoot3MapChallenge.main_no_all_odd"
+      module: "Solution"
+      status: proved
+    - source: "main_block_bound"
+      lean: "FloorRoot3MapChallenge.main_block_bound"
+      module: "Solution"
+      status: proved
+    - source: "main_sqrt2_descent"
+      lean: "FloorRoot3MapChallenge.main_sqrt2_descent"
+      module: "Solution"
+      status: proved
+    - source: "main_cycle_ineq"
+      lean: "FloorRoot3MapChallenge.main_cycle_ineq"
+      module: "Solution"
+      status: proved
+    - source: "main_unconditional_cycle_exclusion"
+      lean: "FloorRoot3MapChallenge.main_unconditional_cycle_exclusion"
+      module: "Solution"
+      status: proved
+    - source: "main_conditional_cycle_length_bound"
+      lean: "FloorRoot3MapChallenge.main_conditional_cycle_length_bound"
+      module: "Solution"
+      status: proved
+    - source: "T_round3_odd_eq_round"
+      lean: "FloorRoot3MapChallenge.T_round3_odd_eq_round"
+      module: "Solution"
+      status: proved
+    - source: "T_round3_odd_unique_nearest_int"
+      lean: "FloorRoot3MapChallenge.T_round3_odd_unique_nearest_int"
+      module: "Solution"
+      status: proved
+    - source: "Tceil3_le_200_enters_four_cycles"
+      lean: "FloorRoot3MapChallenge.Tceil3_le_200_enters_four_cycles"
+      module: "Solution"
+      status: proved
+    - source: "Tround3_le_200_enters_two_cycles"
+      lean: "FloorRoot3MapChallenge.Tround3_le_200_enters_two_cycles"
+      module: "Solution"
+      status: proved
+    - source: "pair_53_42_survives_prop5"
+      lean: "FloorRoot3MapChallenge.pair_53_42_survives_prop5"
+      module: "Solution"
+      status: proved
+    - source: "conjecture_implies_unique_cycle"
+      lean: "FloorRoot3MapChallenge.conjecture_implies_unique_cycle"
+      module: "Solution"
+      status: proved
+    - source: "conjecture_implies_eventually_one"
+      lean: "FloorRoot3MapChallenge.conjecture_implies_eventually_one"
+      module: "Solution"
+      status: proved
+    - source: "paper_thm1_double_odd"
+      lean: "FloorRoot3MapChallenge.paper_thm1_double_odd"
+      module: "Solution"
+      status: proved
+    - source: "paper_thm2_no_all_odd"
+      lean: "FloorRoot3MapChallenge.paper_thm2_no_all_odd"
+      module: "Solution"
+      status: proved
+    - source: "paper_thm3_block_bound"
+      lean: "FloorRoot3MapChallenge.paper_thm3_block_bound"
+      module: "Solution"
+      status: proved
+    - source: "paper_thm4_sqrt2_descent"
+      lean: "FloorRoot3MapChallenge.paper_thm4_sqrt2_descent"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop5_cycle_ineq"
+      lean: "FloorRoot3MapChallenge.paper_prop5_cycle_ineq"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop6_cycle_exclusion"
+      lean: "FloorRoot3MapChallenge.paper_prop6_cycle_exclusion"
+      module: "Solution"
+      status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib."

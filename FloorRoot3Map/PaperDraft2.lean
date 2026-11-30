@@ -24,8 +24,8 @@ Additions:
   Lean 4 kernel that every start `n ∈ [1, 200]` enters one of the 4 cycles of `T_ceil3` (least
   members `1, 3, 19, 37`, lengths `2, 2, 18, 9`) and one of the 2 cycles of `T_round3` (least
   members `1, 49`, lengths `2, 52`), respectively.
-- `pair_53_42_survives_prop5`: sharpness witness `(a, b) = (53, 42)` for the unconditional
-  `L < 1,192` (`L ≤ 400`) bound `n_min ≤ 29,309` (surviving Proposition 5 at `n_min = 29,308`).
+- `pair_53_42_survives_prop5`: numerical witness showing `(a, b) = (53, 42)` satisfies the
+  Proposition 5 logarithmic inequality at `n_min = 29,308` (near the `L < 1,192` upper bound `29,309`).
 - `conjecture_implies_unique_cycle` and `conjecture_implies_eventually_one`: formal implications
   from the open conjecture `FloorRoot3Conjecture` (the conjecture itself remains open).
 - Six 1-to-1 headline alignment bundles (`paper_thm1_double_odd`, `paper_thm2_no_all_odd`,
@@ -420,8 +420,8 @@ theorem paper_thm2_no_all_odd :
 
 /-- **Paper Theorem 3 (`thm:block-bound`):** Every chain of `m` consecutive `3v - 1` blocks
 satisfies `m ≤ 4` and advances `T^[3*j] v = blockNext^[j] v`; the bound is sharp and minimal at
-`v₀ = 1,793`, yielding `1,793 → 2,689 → 4,033 → 6,049 → 9,073` (and least starts `1, 3, 17, 241,
-1,793` for `0..4` blocks). -/
+`v₀ = 1,793`, yielding `1,793 → 2,689 → 4,033 → 6,049 → 9,073` (the shorter least starts `1, 3, 17, 241`
+are proved separately in `least_block_starts`). -/
 theorem paper_thm3_block_bound :
     (∀ v m, HasConsecutiveBlocks v m → m ≤ 4 ∧ ∀ j ≤ m, T^[3 * j] v = blockNext^[j] v) ∧
     (HasConsecutiveBlocks 1793 4 ∧ ∀ v < 1793, ¬ HasConsecutiveBlocks v 4) ∧

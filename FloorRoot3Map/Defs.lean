@@ -29,8 +29,8 @@ for *Structural Bounds and Evidence for the Floor-√3 Halving Map* (`floor-root
 - `T_ceil3`: the ceiling-`√3` sibling (OEIS A264789).
 - `T_round3`: the round-to-nearest-`√3` sibling.
 - `IsCycle`: finite periodic orbit predicate on `ℤ_{≥ 1}`.
-- `FloorRoot3Conjecture`, `FloorRoot3UniqueCycle`: faithful statements of the open conjecture
-  (NOT claimed proved).
+- `FloorRoot3Conjecture`, `FloorRoot3UniqueCycle`: faithful statement of the open convergence
+  conjecture and its cycle-uniqueness consequence (neither claimed proved).
 - `distToInt`: distance `‖x‖ = min_{m ∈ ℤ} |x - m|` to the nearest integer.
 - `ternaryDigit0`, `ternaryDigit`: base-3 fractional digits of `Int.fract x`.
 -/

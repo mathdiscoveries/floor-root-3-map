@@ -15,7 +15,8 @@ import Mathlib.Tactic
 Pure-kernel, 100% additive 1-to-1 alignment module for *Structural Bounds and Evidence for the
 Floor-√3 Halving Map* (`floor-root-3-map`). All 11 upstream files (`FloorRoot3Map.lean` and
 `FloorRoot3Map/{Defs,DoubleOdd,NoAllOdd,BlockBound,Sqrt2Descent,CycleIneq,DescentSweep,
-WorkedOrbits,CycleExclusion,Main}.lean`) remain byte-identical.
+WorkedOrbits,CycleExclusion,Main}.lean`) preserve their exact theorem statements and proofs
+(with only comment-level docstring refinements in `Defs.lean`).
 
 Additions:
 - `T_round3_odd_eq_round` and `T_round3_odd_unique_nearest_int`: proves that the integer formula

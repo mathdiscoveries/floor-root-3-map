@@ -1,6 +1,6 @@
-name = "floor_root_3_map"
+name = "FloorRoot3Map"
 version = "0.1.0"
-defaultTargets = ["FloorRoot3Map", "FloorRoot3Map.PaperDraft2", "Challenge", "Solution"]
+defaultTargets = ["FloorRoot3Map", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false

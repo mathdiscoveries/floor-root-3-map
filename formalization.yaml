@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map"
-  description: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only). Companion paper and verification archive: https://mathdiscoveries.org/results/floor-root-3-map."
+  description: "Pure-kernel Lean 4 formalization of six structural bounds and finite verifications for the floor-sqrt(3) halving map T(n) = n/2 for even n and T(n) = floor(n*sqrt(3)) for odd n. The library proves the double-odd identity T(T(n)) in {3n - 1, 3n - 2} separated at {n*sqrt(3)} = 1/sqrt(3), rules out non-trivial eventually all-odd orbits via the exact even-index formula n_{2j} = 3^j*a + 1 and constant base-3 digits of {a*sqrt(3)}, bounds consecutive 3v - 1 halving blocks by at most 4 (sharp and minimal at v_0 = 1793), proves global convergence to {1} for the companion floor-sqrt(2) map, establishes necessary cycle inequalities 0 < sqrt(3) - 2^(b/a) < 1/n_min for any non-trivial cycle, verifies convergence for all 1 <= n <= 29697, unconditionally rules out non-trivial cycles of length L < 1192, and proves L >= 398655 whenever n_min >= 5.07e9. Global convergence to 1 remains open. Companion paper and verification archive: https://mathdiscoveries.org/results/floor-root-3-map."
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"

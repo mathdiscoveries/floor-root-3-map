@@ -15,3 +15,4 @@ public import FloorRoot3Map.WorkedOrbits
 public import FloorRoot3Map.DescentSweep
 public import FloorRoot3Map.CycleExclusion
 public import FloorRoot3Map.Main
+public import FloorRoot3Map.PaperDraft2

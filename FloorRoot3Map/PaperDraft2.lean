@@ -5,7 +5,16 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import FloorRoot3Map
+public import FloorRoot3Map.Defs
+public import FloorRoot3Map.DoubleOdd
+public import FloorRoot3Map.NoAllOdd
+public import FloorRoot3Map.BlockBound
+public import FloorRoot3Map.Sqrt2Descent
+public import FloorRoot3Map.CycleIneq
+public import FloorRoot3Map.WorkedOrbits
+public import FloorRoot3Map.DescentSweep
+public import FloorRoot3Map.CycleExclusion
+public import FloorRoot3Map.Main
 
 import Mathlib.Tactic
 

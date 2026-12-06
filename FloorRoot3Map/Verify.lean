@@ -5,13 +5,14 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import FloorRoot3Map
+public import FloorRoot3Map.PaperDraft2
 
 /-!
-# Axiom Verification Audit for `FloorRoot3Map`
+# Complete Unified Pure-Kernel Axiom Verification for `FloorRoot3Map` (Draft 2/3)
 
-Prints the Lean 4 kernel axioms used by every public `theorem` and `lemma` in
-`FloorRoot3Map` (150/150 = 100% coverage across all 10 modules). A clean audit must show ONLY
+Prints the Lean 4 kernel axioms used by every public `theorem` and `lemma` across the entire
+11-module `FloorRoot3Map.PaperDraft2` closure (`150` upstream declarations + `13` additive
+declarations in `PaperDraft2.lean` = `163` audited declarations). A clean audit must show ONLY
 Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
 -/
@@ -185,3 +186,18 @@ Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `
 #print axioms FloorRoot3Map.main_cycle_ineq
 #print axioms FloorRoot3Map.main_unconditional_cycle_exclusion
 #print axioms FloorRoot3Map.main_conditional_cycle_length_bound
+
+-- PaperDraft2.lean (13 public theorems/lemmas)
+#print axioms FloorRoot3Map.T_round3_odd_eq_round
+#print axioms FloorRoot3Map.T_round3_odd_unique_nearest_int
+#print axioms FloorRoot3Map.Tceil3_le_200_enters_four_cycles
+#print axioms FloorRoot3Map.Tround3_le_200_enters_two_cycles
+#print axioms FloorRoot3Map.pair_53_42_survives_prop5
+#print axioms FloorRoot3Map.conjecture_implies_unique_cycle
+#print axioms FloorRoot3Map.conjecture_implies_eventually_one
+#print axioms FloorRoot3Map.paper_thm1_double_odd
+#print axioms FloorRoot3Map.paper_thm2_no_all_odd
+#print axioms FloorRoot3Map.paper_thm3_block_bound
+#print axioms FloorRoot3Map.paper_thm4_sqrt2_descent
+#print axioms FloorRoot3Map.paper_prop5_cycle_ineq
+#print axioms FloorRoot3Map.paper_prop6_cycle_exclusion

@@ -1,24 +1,30 @@
-# Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map
+# FloorRoot3Map (Lean 4 Formalization)
 
-Lean 4 + Mathlib formalization packaged for the Palomar Registry.
+Pure-kernel Lean 4 (`v4.35.0` + Mathlib) formalization of *Structural Bounds and Evidence for the Floor-√3 Halving Map*.
 
-- **Author / Maintainer:** Tyler B. Hughes
-- **Companion page:** https://mathdiscoveries.org/results/floor-root-3-map
-- **Repository:** https://github.com/mathdiscoveries/floor-root-3-map
-- **License:** Apache-2.0
+## Scope
 
-## Build and Check
+Compares all 6 proved headline theorems in `Challenge.lean` / `Solution.lean` / `comparator.json` backed by 163 audited public declarations in `FloorRoot3Map/VerifyDraft2.lean` (`0 sorry`, `0 native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only):
+
+1. `paper_thm1_double_odd` — double-odd step dichotomy `T(T(n)) ∈ {3n - 1, 3n - 2}`.
+2. `paper_thm2_no_all_odd` — no non-trivial all-odd orbit and base-3 odd-run bound `k < log_3(4a) + 1`.
+3. `paper_thm3_block_bound` — sharp bound of at most 4 consecutive `(3v - 1)`-halving blocks, minimal at `1,793`.
+4. `paper_thm4_sqrt2_descent` — global convergence and unique cycle `{1}` for the companion floor-`√2` map `F`.
+5. `paper_prop5_cycle_ineq` — product and logarithmic inequalities for any non-trivial cycle `C ≠ {1}` (conditional on the open cycle-uniqueness problem `FloorRoot3UniqueCycle`).
+6. `paper_prop6_cycle_exclusion` — exhaustive convergence through `29,697`, worked orbits, sibling cycles (`T_ceil3`, `T_round3`), unconditional cycle exclusion `L < 1,192`, and conditional bound `L ≥ 398,655` for `n_min ≥ 5.07 × 10^9`.
+
+Conjecture 7 (`FloorRoot3Conjecture` / `FloorRoot3UniqueCycle`) remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+
+## Building
 
 ```bash
-lake build
+lake build FloorRoot3Map Challenge Solution FloorRoot3Map.Sanity FloorRoot3Map.VerifyDraft2
 ```
 
-`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library). Optional audit modules (such as `Verify` or `Sanity`, when present) can be built individually with `lake build <Module>`, and independent `Challenge`/`Solution` equivalence checking runs via the external Palomar comparator against `comparator.json`.
+See https://mathdiscoveries.org/results/floor-root-3-map for the companion preprint and verification archive.
 
 ## Prior Work and Antecedents
 
-- **Ingo Althöfer, Michael Hartisch, and Thomas Zipproth**, *"Analysis of a Collatz Game and Other Variants of the 3n+1 Problem"* (`https://doi.org/10.1007/978-3-031-54968-7_11`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Collatz-like variants and general convergence conjecture (, ; the explicit two-parameter odd-part formula...
+- **I. Althöfer, M. Hartisch, and T. Zipproth**, *"Analysis of a Collatz Game and Other Variants of the 3n+1 Problem"* (`https://doi.org/10.1007/978-3-031-54968-7_11`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Collatz-like variants and the general convergence conjecture for floor-irrational halving maps (Sec. 1...
 
-## Provenance and Review Status
-
-Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review take place in the Palomar submission pipeline after this package is submitted.
+Note: Checksums printed in the paper or companion dossier identify the audited source files; `READER_CHECKSUMS.json` maps each modified file to the reader copy supplied here.

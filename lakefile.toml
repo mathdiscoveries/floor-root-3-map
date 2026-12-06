@@ -1,4 +1,4 @@
-name = "FloorRoot3Map"
+name = "floor_root_3_map"
 version = "0.1.0"
 defaultTargets = ["FloorRoot3Map", "Challenge", "Solution"]
 

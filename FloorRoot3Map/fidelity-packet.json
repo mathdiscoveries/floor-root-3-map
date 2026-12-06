@@ -1,0 +1,430 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.F",
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => if n % 2 = 0 then n / 2 else (2 * n ^ 2).sqrt"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.FloorRoot3UniqueCycle",
+      "type": "Prop",
+      "value": "∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C = {1}"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.HasConsecutiveBlocks",
+      "type": "ℕ → ℕ → Prop",
+      "value": "fun (v m : ℕ) => ∀ j < m, FloorRoot3Map.IsBlock (FloorRoot3Map.blockNext^[j] v)"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.IsBlock",
+      "type": "ℕ → Prop",
+      "value": "fun (v : ℕ) => v % 2 = 1 ∧ FloorRoot3Map.T v % 2 = 1 ∧ FloorRoot3Map.T (FloorRoot3Map.T v) = 3 * v - 1"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.IsCycle",
+      "type": "(ℕ → ℕ) → Finset ℕ → Prop",
+      "value": "fun (f : ℕ → ℕ) (C : Finset ℕ) =>\n  C.Nonempty ∧ (∀ x ∈ C, 1 ≤ x) ∧ (∀ x ∈ C, f x ∈ C) ∧ ∀ x ∈ C, ∀ y ∈ C, ∃ (k : ℕ), f^[k] x = y"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.T",
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => if n % 2 = 0 then n / 2 else (3 * n ^ 2).sqrt"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.T_ceil3",
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => if n % 2 = 0 then n / 2 else (3 * n ^ 2).sqrt + 1"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.T_round3",
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => if n % 2 = 0 then n / 2 else ((12 * n ^ 2).sqrt + 1) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.blockNext",
+      "type": "ℕ → ℕ",
+      "value": "fun (v : ℕ) => (3 * v - 1) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.ceil3CycleNodes",
+      "type": "List ℕ",
+      "value": "[1, 2, 3, 6, 19, 33, 58, 29, 51, 89, 155, 269, 466, 233, 404, 202, 101, 175, 304, 152, 76, 38, 37, 65, 113, 196, 98, 49,\n  85, 148, 74]"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.cycleEven",
+      "type": "Finset ℕ → Finset ℕ",
+      "value": "fun (C : Finset ℕ) => {x ∈ C | x % 2 = 0}"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.cycleEvenCount",
+      "type": "Finset ℕ → ℕ",
+      "value": "fun (C : Finset ℕ) => (FloorRoot3Map.cycleEven C).card"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.cycleOdd",
+      "type": "Finset ℕ → Finset ℕ",
+      "value": "fun (C : Finset ℕ) => {x ∈ C | x % 2 = 1}"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.cycleOddCount",
+      "type": "Finset ℕ → ℕ",
+      "value": "fun (C : Finset ℕ) => (FloorRoot3Map.cycleOdd C).card"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.distToInt",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => min (Int.fract x) (1 - Int.fract x)"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.round3CycleNodes",
+      "type": "List ℕ",
+      "value": "have y :=\n  have y :=\n    have y := [150, 75, 130, 65, 113, 196, 98];\n    1598 :: 799 :: 1384 :: 692 :: 346 :: 173 :: 300 :: y;\n  have y := 410 :: 205 :: 355 :: 615 :: 1065 :: 1845 :: 3196 :: y;\n  182 :: 91 :: 158 :: 79 :: 137 :: 237 :: y;\nhave y :=\n  have y := 559 :: 968 :: 484 :: 242 :: 121 :: 210 :: 105 :: y;\n  497 :: 861 :: 1491 :: 2582 :: 1291 :: 2236 :: 1118 :: y;\nhave y := 442 :: 221 :: 383 :: 663 :: 1148 :: 574 :: 287 :: y;\n1 :: 2 :: 49 :: 85 :: 147 :: 255 :: y"
+    },
+    {
+      "kind": "def",
+      "name": "FloorRoot3Map.ternaryDigit",
+      "type": "ℝ → ℕ → ℕ",
+      "value": "fun (x : ℝ) (m : ℕ) => FloorRoot3Map.ternaryDigit0 x (m - 1)"
+    },
+    {
+      "equations": [
+        {
+          "name": "FloorRoot3Map.ternaryDigit0.eq_1",
+          "statement": "∀ (x : ℝ) (j : ℕ), FloorRoot3Map.ternaryDigit0 x j = ⌊3 * Int.fract (3 ^ j * x)⌋₊"
+        }
+      ],
+      "kind": "def",
+      "name": "FloorRoot3Map.ternaryDigit0",
+      "type": "ℝ → ℕ → ℕ",
+      "value": "fun (x : ℝ) (j : ℕ) => ⌊3 * Int.fract (3 ^ j * x)⌋₊"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "FloorRoot3Map.F",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.F",
+      "details": [
+        "Nat.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.F",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.IsBlock",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.IsBlock",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FloorRoot3Map.T",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.T",
+      "details": [
+        "Nat.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.T",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.T_ceil3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.T_ceil3",
+      "details": [
+        "Nat.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.T_ceil3",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.T_round3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.T_round3",
+      "details": [
+        "Nat.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.T_round3",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.blockNext",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.blockNext",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FloorRoot3Map.cycleEven",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.cycleOdd",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "details": [
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "details": [
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "FloorRoot3Map.paper_thm4_sqrt2_descent",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "FloorRoot3Map.ternaryDigit",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "statement": "∀ {C : Finset ℕ} (hC : FloorRoot3Map.IsCycle FloorRoot3Map.T C),\n  C ≠ {1} →\n    have a := FloorRoot3Map.cycleOddCount C;\n    have b := FloorRoot3Map.cycleEvenCount C;\n    have nmin := C.min' ⋯;\n    3 ≤ nmin ∧ nmin % 2 = 1 ∧ 1 ≤ a ∧ 1 ≤ b ∧ a + b = C.card ∧ 2 ^ (2 * b) < 3 ^ a ∧ 0 < √3 - 2 ^ (↑b / ↑a) ∧ √3 - 2 ^ (↑b / ↑a) < 1 / ↑nmin ∧ 0 < ↑a * Real.log √3 - ↑b * Real.log 2 ∧ ↑a * Real.log √3 - ↑b * Real.log 2 < ↑a / (√3 * ↑nmin - 1)",
+      "statement_sha256": "3370babc8674aee1ac5f2d6f7679889347ce24b5195b04a033140478f2a17771",
+      "statement_typed": "∀ {C : Finset ℕ} (hC : FloorRoot3Map.IsCycle FloorRoot3Map.T C),\n  C ≠ {1} →\n    have a := FloorRoot3Map.cycleOddCount C;\n    have b := FloorRoot3Map.cycleEvenCount C;\n    have nmin := C.min' ⋯;\n    3 ≤ nmin ∧ nmin % 2 = 1 ∧ 1 ≤ a ∧ 1 ≤ b ∧ a + b = C.card ∧ 2 ^ (2 * b) < 3 ^ a ∧ 0 < √3 - 2 ^ ((↑b : ℝ) / (↑a : ℝ)) ∧ √3 - 2 ^ ((↑b : ℝ) / (↑a : ℝ)) < 1 / (↑nmin : ℝ) ∧ 0 < (↑a : ℝ) * Real.log √3 - (↑b : ℝ) * Real.log 2 ∧ (↑a : ℝ) * Real.log √3 - (↑b : ℝ) * Real.log 2 < (↑a : ℝ) / (√3 * (↑nmin : ℝ) - 1)"
+    },
+    {
+      "name": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "statement": "(∀ (n : ℕ), 1 ≤ n → n ≤ 29697 → ∃ (r : ℕ), FloorRoot3Map.T^[r] n = 1) ∧\n  ((FloorRoot3Map.T^[8] 7 = 1 ∧ ∀ i < 8, FloorRoot3Map.T^[i] 7 ≠ 1) ∧ (FloorRoot3Map.T^[12] 9 = 1 ∧ ∀ i < 12, FloorRoot3Map.T^[i] 9 ≠ 1) ∧ (FloorRoot3Map.T^[7] 11 = 1 ∧ ∀ i < 7, FloorRoot3Map.T^[i] 11 ≠ 1) ∧ (FloorRoot3Map.T^[13] 17 = 1 ∧ ∀ i < 13, FloorRoot3Map.T^[i] 17 ≠ 1) ∧ (FloorRoot3Map.T^[19] 27 = 1 ∧ ∀ i < 19, FloorRoot3Map.T^[i] 27 ≠ 1) ∧ FloorRoot3Map.T^[89] 31 = 1 ∧ (∀ i < 89, FloorRoot3Map.T^[i] 31 ≠ 1) ∧ (∀ i ≤ 89, FloorRoot3Map.T^[i] 31 ≤ 3836) ∧ FloorRoot3Map.T^[36] 31 = 3836 ∧ FloorRoot3Map.T^[70] 31 = 27 ∧ (∀ i < 70, 31 ≤ FloorRoot3Map.T^[i] 31) ∧ {i ∈ Finset.range 89 | FloorRoot3Map.T^[i] 31 % 2 = 1}.card = 47) ∧\n    ((∀ (n : ℕ), 1 ≤ n → n ≤ 40 → n ≠ 31 → ∃ r ≤ 21, FloorRoot3Map.T^[r] n = 1) ∧ FloorRoot3Map.F^[9] 11 = 10 ∧ FloorRoot3Map.F^[18] 11 = 1) ∧\n      ((have c1 := [1, 2];\n          have c3 := [3, 6];\n          have c19 := [19, 33, 58, 29, 51, 89, 155, 269, 466, 233, 404, 202, 101, 175, 304, 152, 76, 38];\n          have c37 := [37, 65, 113, 196, 98, 49, 85, 148, 74];\n          (FloorRoot3Map.IsCycle FloorRoot3Map.T_ceil3 c1.toFinset ∧ c1.toFinset.card = 2 ∧ ∀ x ∈ c1.toFinset, 1 ≤ x) ∧ (FloorRoot3Map.IsCycle FloorRoot3Map.T_ceil3 c3.toFinset ∧ c3.toFinset.card = 2 ∧ ∀ x ∈ c3.toFinset, 3 ≤ x) ∧ (FloorRoot3Map.IsCycle FloorRoot3Map.T_ceil3 c19.toFinset ∧ c19.toFinset.card = 18 ∧ ∀ x ∈ c19.toFinset, 19 ≤ x) ∧ FloorRoot3Map.IsCycle FloorRoot3Map.T_ceil3 c37.toFinset ∧ c37.toFinset.card = 9 ∧ ∀ x ∈ c37.toFinset, 37 ≤ x) ∧\n          (have r1 := [1, 2];\n            have r49 :=\n              have y :=\n                have y :=\n                  have y := [150, 75, 130, 65, 113, 196, 98];\n                  799 :: 1384 :: 692 :: 346 :: 173 :: 300 :: y;\n                have y := 205 :: 355 :: 615 :: 1065 :: 1845 :: 3196 :: 1598 :: y;\n                91 :: 158 :: 79 :: 137 :: 237 :: 410 :: y;\n              have y :=\n                have y := 968 :: 484 :: 242 :: 121 :: 210 :: 105 :: 182 :: y;\n                1491 :: 2582 :: 1291 :: 2236 :: 1118 :: 559 :: y;\n              have y := 383 :: 663 :: 1148 :: 574 :: 287 :: 497 :: 861 :: y;\n              49 :: 85 :: 147 :: 255 :: 442 :: 221 :: y;\n            (FloorRoot3Map.IsCycle FloorRoot3Map.T_round3 r1.toFinset ∧ r1.toFinset.card = 2 ∧ ∀ x ∈ r1.toFinset, 1 ≤ x) ∧ FloorRoot3Map.IsCycle FloorRoot3Map.T_round3 r49.toFinset ∧ r49.toFinset.card = 52 ∧ ∀ x ∈ r49.toFinset, 49 ≤ x) ∧\n            (∀ (n : ℕ), 1 ≤ n → n ≤ 200 → ∃ r ≤ 240, FloorRoot3Map.T_ceil3^[r] n ∈ FloorRoot3Map.ceil3CycleNodes) ∧ ∀ (n : ℕ), 1 ≤ n → n ≤ 200 → ∃ r ≤ 280, FloorRoot3Map.T_round3^[r] n ∈ FloorRoot3Map.round3CycleNodes) ∧\n        ((∀ (C : Finset ℕ) (hC : FloorRoot3Map.IsCycle FloorRoot3Map.T C), C ≠ {1} → C.card < 1192 → C.min' ⋯ ≤ 29309) ∧ (∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C.card < 1192 → C = {1}) ∧ ∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C.card ≤ 400 → C = {1}) ∧ (∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C ≠ {1} → (∀ x ∈ C, 5070000000 ≤ x) → 398655 ≤ C.card) ∧ (∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C ≠ {1} → (∀ x ∈ C, 12000000000 < x) → 398655 ≤ C.card) ∧ 222404 + 176251 = 398655 ∧ 0 < √3 - 2 ^ (176251 / 222404) ∧ √3 - 2 ^ (176251 / 222404) < 1 / 12000000000 ∧ 0 < 222404 * Real.log √3 - 176251 * Real.log 2 ∧ 222404 * Real.log √3 - 176251 * Real.log 2 < 222404 / (√3 * 12000000000 - 1)",
+      "statement_sha256": "babd5653bc61d179362b65a2082d3113c6a0aac62242f8695ebb2f5dbcafc4b6"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FloorRoot3Map.paper_thm1_double_odd",
+      "statement": "∀ {n : ℕ}, n % 2 = 1 → FloorRoot3Map.T n % 2 = 1 → Int.fract (↑n * √3) ≠ 1 / √3 ∧ (FloorRoot3Map.T (FloorRoot3Map.T n) = if Int.fract (↑n * √3) < 1 / √3 then 3 * n - 1 else 3 * n - 2) ∧ (3 * n - 1) % 2 = 0 ∧ FloorRoot3Map.T (3 * n - 1) = (3 * n - 1) / 2 ∧ (3 * n - 2) % 2 = 1",
+      "statement_sha256": "4b5db5e795c009b6d2e88e3e4e7dc858adf8e8e34076a1e0d63139e089ca4128",
+      "statement_typed": "∀ {n : ℕ}, n % 2 = 1 → FloorRoot3Map.T n % 2 = 1 → Int.fract ((↑n : ℝ) * √3) ≠ 1 / √3 ∧ (FloorRoot3Map.T (FloorRoot3Map.T n) = if Int.fract ((↑n : ℝ) * √3) < 1 / √3 then 3 * n - 1 else 3 * n - 2) ∧ (3 * n - 1) % 2 = 0 ∧ FloorRoot3Map.T (3 * n - 1) = (3 * n - 1) / 2 ∧ (3 * n - 2) % 2 = 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "statement": "(∀ (n : ℕ), 1 ≤ n → (∃ (N : ℕ), ∀ t ≥ N, FloorRoot3Map.T^[t] n % 2 = 1) → ∃ (r : ℕ), FloorRoot3Map.T^[r] n = 1) ∧\n  ∀ (n₀ k : ℕ),\n    1 < n₀ →\n      1 ≤ k →\n        (∀ i ≤ 2 * k, FloorRoot3Map.T^[i] n₀ % 2 = 1) →\n          have a := n₀ - 1;\n          (∀ j ≤ k, FloorRoot3Map.T^[2 * j] n₀ = 3 ^ j * a + 1) ∧ (∀ j < k, Int.fract (3 ^ j * ↑a * √3) < 2 - √3 ∨ 2 - 2 / √3 < Int.fract (3 ^ j * ↑a * √3)) ∧ (∀ (m : ℕ), 1 ≤ m → m ≤ k → FloorRoot3Map.ternaryDigit (↑a * √3) m ≠ 1) ∧ (2 ≤ k → (∀ (m : ℕ), 1 ≤ m → m ≤ k - 1 → FloorRoot3Map.ternaryDigit (↑a * √3) m = 0) ∨ ∀ (m : ℕ), 1 ≤ m → m ≤ k - 1 → FloorRoot3Map.ternaryDigit (↑a * √3) m = 2) ∧ 3 ^ (k - 1) < 4 * a ∧ ↑k < Real.logb 3 (1 / FloorRoot3Map.distToInt (↑a * √3)) + 1 ∧ Real.logb 3 (1 / FloorRoot3Map.distToInt (↑a * √3)) + 1 < Real.logb 3 (4 * ↑a) + 1",
+      "statement_sha256": "5a470df85c15e80a15d282436ee035f00abf4741212a389423a647d1dd17759f",
+      "statement_typed": "(∀ (n : ℕ), 1 ≤ n → (∃ (N : ℕ), ∀ t ≥ N, FloorRoot3Map.T^[t] n % 2 = 1) → ∃ (r : ℕ), FloorRoot3Map.T^[r] n = 1) ∧\n  ∀ (n₀ k : ℕ),\n    1 < n₀ →\n      1 ≤ k →\n        (∀ i ≤ 2 * k, FloorRoot3Map.T^[i] n₀ % 2 = 1) →\n          have a := n₀ - 1;\n          (∀ j ≤ k, FloorRoot3Map.T^[2 * j] n₀ = 3 ^ j * a + 1) ∧ (∀ j < k, Int.fract (3 ^ j * (↑a : ℝ) * √3) < 2 - √3 ∨ 2 - 2 / √3 < Int.fract (3 ^ j * (↑a : ℝ) * √3)) ∧ (∀ (m : ℕ), 1 ≤ m → m ≤ k → FloorRoot3Map.ternaryDigit ((↑a : ℝ) * √3) m ≠ 1) ∧ (2 ≤ k → (∀ (m : ℕ), 1 ≤ m → m ≤ k - 1 → FloorRoot3Map.ternaryDigit ((↑a : ℝ) * √3) m = 0) ∨ ∀ (m : ℕ), 1 ≤ m → m ≤ k - 1 → FloorRoot3Map.ternaryDigit ((↑a : ℝ) * √3) m = 2) ∧ 3 ^ (k - 1) < 4 * a ∧ (↑k : ℝ) < Real.logb 3 (1 / FloorRoot3Map.distToInt ((↑a : ℝ) * √3)) + 1 ∧ Real.logb 3 (1 / FloorRoot3Map.distToInt ((↑a : ℝ) * √3)) + 1 < Real.logb 3 (4 * (↑a : ℝ)) + 1"
+    },
+    {
+      "name": "FloorRoot3Map.paper_thm3_block_bound",
+      "statement": "(∀ (v m : ℕ), FloorRoot3Map.HasConsecutiveBlocks v m → m ≤ 4 ∧ ∀ j ≤ m, FloorRoot3Map.T^[3 * j] v = FloorRoot3Map.blockNext^[j] v) ∧ (FloorRoot3Map.HasConsecutiveBlocks 1793 4 ∧ ∀ v < 1793, ¬FloorRoot3Map.HasConsecutiveBlocks v 4) ∧ (FloorRoot3Map.blockNext 1793 = 2689 ∧ FloorRoot3Map.blockNext 2689 = 4033 ∧ FloorRoot3Map.blockNext 4033 = 6049 ∧ FloorRoot3Map.blockNext 6049 = 9073 ∧ ¬FloorRoot3Map.IsBlock 9073) ∧ FloorRoot3Map.T 1793 = 3105 ∧ FloorRoot3Map.T 3105 = 5378 ∧ FloorRoot3Map.T 5378 = 2689 ∧ FloorRoot3Map.T 2689 = 4657 ∧ FloorRoot3Map.T 4657 = 8066 ∧ FloorRoot3Map.T 8066 = 4033 ∧ FloorRoot3Map.T 4033 = 6985 ∧ FloorRoot3Map.T 6985 = 12098 ∧ FloorRoot3Map.T 12098 = 6049 ∧ FloorRoot3Map.T 6049 = 10477 ∧ FloorRoot3Map.T 10477 = 18146 ∧ FloorRoot3Map.T 18146 = 9073",
+      "statement_sha256": "e34a87106b92966a0e1c177bb940a9e791a69219efd8977187a5c65a544ef665"
+    },
+    {
+      "name": "FloorRoot3Map.paper_thm4_sqrt2_descent",
+      "statement": "(∀ (x : ℕ), 1 < x → x % 2 = 1 → ∃ (r : ℕ), 1 ≤ r ∧ FloorRoot3Map.F^[r] x < x) ∧ (∀ (n : ℕ), 1 ≤ n → ∃ (r : ℕ), FloorRoot3Map.F^[r] n = 1) ∧ ∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.F C → C = {1}",
+      "statement_sha256": "141d7f031f8ceb46c9b77dbaada781b0bab893ff3497d1ab7038ce366ff4a749"
+    }
+  ]
+}

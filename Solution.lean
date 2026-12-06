@@ -8,9 +8,9 @@ module
 public import FloorRoot3Map
 
 /-!
-# Palomar Solution: Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map
+# Palomar Solution: The Floor-√3 Halving Map
 
-Re-exports the proved theorems of `FloorRoot3Map` matching `Challenge.lean`
-(`comparator.json`). Zero `sorry`, zero `native_decide`, standard axioms only.
-Generated and checked by AI systems.
+Direct pure-kernel re-export of the `FloorRoot3Map` library proving all 6 compared
+headline theorems in `Challenge.lean` with zero `sorry`, zero `native_decide`,
+and standard axioms (`propext`, `Classical.choice`, `Quot.sound`) only.
 -/

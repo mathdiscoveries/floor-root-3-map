@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "target": "FloorRoot3Map",
+  "sources_sha256": "95354c31f5078b0f684850bb2c49c9c22438f3f6db5703b00ff6f7ca1e6457f5",
+  "open_problems": [
+    {
+      "lean_def": "FloorRoot3Map.FloorRoot3UniqueCycle",
+      "source_quote": "`{1}` is the unique cycle of `T` (`∀ C : Finset ℕ, IsCycle T C → C = {1}`)",
+      "lean_statement_sha256": "6c4d750583cea0ed565a6a957f58697ab3bd299ccbd772590cbdd361ac585df3",
+      "open_citation": "Open: uniqueness of the cycle {1} (equivalently, with global convergence, the floor-sqrt(3) halving map conjecture) is stated as Conjecture 7 of the companion preprint on the floor-sqrt(3) halving map and remains unresolved; it is a member of the generalized Collatz (3x+1) problem class surveyed in J. C. Lagarias, \"The 3x+1 problem and its generalizations\", Amer. Math. Monthly 92 (1985), 3-23, for which no general method settles cycle uniqueness. The formalization proves only partial results (no nontrivial cycle of length < 1192; length >= 398655 for cycles above 5.07e9), not the conjecture."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "For every odd integer `n` with `T(n)` odd, `{n√3} ≠ 1/√3`, `T(T(n)) = 3n - 1` if `{n√3} < 1/√3` and `3n - 2` otherwise, `3n - 1` is even and halves under `T` to `(3n - 1)/2`, and `3n - 2` is odd.",
+      "lean_theorem": "FloorRoot3Map.paper_thm1_double_odd",
+      "lean_statement_sha256": "4b5db5e795c009b6d2e88e3e4e7dc858adf8e8e34076a1e0d63139e089ca4128",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FloorRoot3MapSanity.paper_thm1_double_odd_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "Every positive integer `n ≥ 1` whose `T`-orbit is eventually always odd reaches `1`; moreover, for every `n₀ > 1` and `k ≥ 1` whose iterates `T^[0] n₀, ..., T^[2k] n₀` are all odd (with `a = n₀ - 1`), `T^[2j] n₀ = 3^j a + 1` for all `j ≤ k`, `{3^j a √3} ∈ (0, 2 - √3) ∪ (2 - 2/√3, 1)` for all `j < k`, the first `k` ternary digits of `{a√3}` omit `1` (and for `k ≥ 2`, the first `k - 1` digits are either all `0` or all `2`), `3^(k - 1) < 4a`, and `k < log_3(1 / ‖a√3‖) + 1 < log_3(4a) + 1`.",
+      "lean_theorem": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "lean_statement_sha256": "5a470df85c15e80a15d282436ee035f00abf4741212a389423a647d1dd17759f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Every chain of `m` consecutive `3v - 1` blocks satisfies `m ≤ 4` and advances `T^[3j] v = blockNext^[j] v` for `j ≤ m`; the bound `m = 4` is achieved and minimal at `v = 1,793`, yielding the block chain `1,793 → 2,689 → 4,033 → 6,049 → 9,073` (where `9,073` is not a block) and its exact 12-step `T`-orbit.",
+      "lean_theorem": "FloorRoot3Map.paper_thm3_block_bound",
+      "lean_statement_sha256": "e34a87106b92966a0e1c177bb940a9e791a69219efd8977187a5c65a544ef665",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For the companion floor-`√2` halving map `F`, every odd `x > 1` drops strictly below `x` in finitely many steps, every `n ≥ 1` reaches `1`, and `{1}` is the unique cycle of `F`.",
+      "lean_theorem": "FloorRoot3Map.paper_thm4_sqrt2_descent",
+      "lean_statement_sha256": "141d7f031f8ceb46c9b77dbaada781b0bab893ff3497d1ab7038ce366ff4a749",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "Conditional on the open cycle-uniqueness problem `FloorRoot3UniqueCycle`, every non-trivial cycle `C ≠ {1}` of `T` (with `a` odd elements, `b` even elements, and least element `n_min`) satisfies `n_min ≥ 3`, `n_min` odd, `a ≥ 1`, `b ≥ 1`, `a + b = |C|`, `2^(2b) < 3^a`, `0 < √3 - 2^(b/a) < 1 / n_min`, and `0 < a log √3 - b log 2 < a / (√3 n_min - 1)`.",
+      "lean_theorem": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "lean_statement_sha256": "3370babc8674aee1ac5f2d6f7679889347ce24b5195b04a033140478f2a17771",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "conditional_witness": "FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond",
+      "open_problem": "FloorRoot3Map.FloorRoot3UniqueCycle"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "Pure-kernel verification proves convergence to `1` for every `1 ≤ n ≤ 29,697`, exact worked orbits of `7, 9, 11, 17, 27, 31` (plus `n ≤ 40` excluding `31` within 21 steps and the companion `F`-orbit of `11`), the four cycles of `T_ceil3` and two cycles of `T_round3` with completeness through `1 ≤ n ≤ 200`, unconditional exclusion of every non-trivial cycle of `T` with length `L < 1,192` (with `n_min ≤ 29,309` and subrange `L ≤ 400`), conditional lower bound `L ≥ 398,655` whenever every member of `C ≠ {1}` is `≥ 5.07 × 10^9` (or `> 1.2 × 10^10`), and survival of the mediant pair `(222,404, 176,251)` under both Proposition 5 inequalities at `n_min = 1.2 × 10^10`.",
+      "lean_theorem": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "lean_statement_sha256": "babd5653bc61d179362b65a2082d3113c6a0aac62242f8695ebb2f5dbcafc4b6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.F",
+      "justification": "Nat n / 2 occurs only in the n % 2 = 0 branch, so the division is exact halving; no floor loss."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.F",
+      "justification": "Nat.sqrt is total and returns floor(sqrt m); Nat.sqrt(2 n^2) = floor(n sqrt2) exactly for every natural n. No junk value."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.F",
+      "justification": "n % 2 = 0 is the standard Nat parity test selecting the even branch."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.IsBlock",
+      "justification": "v % 2 = 1 and (T v) % 2 = 1 are standard parity tests for \"v odd\" and \"T v odd\"."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.IsBlock",
+      "justification": "3 * v - 1 is guarded by the conjunct v % 2 = 1, which forces v >= 1, so 3v - 1 >= 2 never truncates."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.T",
+      "justification": "Nat n / 2 occurs only in the n % 2 = 0 branch, so it is exact halving."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.T",
+      "justification": "Nat.sqrt(3 n^2) = floor(sqrt(3 n^2)) = floor(n sqrt3) exactly; Nat.sqrt is total. Calibrated by T 3 = 5 in the sanity file."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.T",
+      "justification": "n % 2 = 0 is the standard Nat parity test."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.T_ceil3",
+      "justification": "n / 2 only in the even branch; exact halving."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.T_ceil3",
+      "justification": "Nat.sqrt(3 n^2) + 1 = floor(n sqrt3) + 1 = ceil(n sqrt3) for odd n >= 1 because n sqrt3 is irrational; Nat.sqrt total. Calibrated by T_ceil3 3 = 6."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.T_ceil3",
+      "justification": "n % 2 = 0 is the standard Nat parity test."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.T_round3",
+      "justification": "Even branch n / 2 is exact. Odd branch (Nat.sqrt(12 n^2) + 1) / 2 is an intentional floor: floor((floor(2 n sqrt3) + 1)/2) = floor(n sqrt3 + 1/2), the nearest integer to n sqrt3 (no ties, irrational). Calibrated by T_round3 3 = 5."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.T_round3",
+      "justification": "Nat.sqrt(12 n^2) = floor(2 n sqrt3) exactly; Nat.sqrt is total. No junk value."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.T_round3",
+      "justification": "n % 2 = 0 is the standard Nat parity test."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.blockNext",
+      "justification": "(3v - 1) / 2 is only used on block starts (v odd, via HasConsecutiveBlocks / IsBlock), where 3v - 1 is even, so the division is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.blockNext",
+      "justification": "3v - 1 truncates only at v = 0; blockNext is only consumed on odd v (block starts, and the 1793 chain values), so truncation never occurs in any headline use."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.cycleEven",
+      "justification": "x % 2 = 0 filter selects exactly the even members."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.cycleOdd",
+      "justification": "x % 2 = 1 filter selects exactly the odd members; together with cycleEven it partitions C."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "justification": "All divisions are real: b/a with a >= 1 (itself a conjunct, so the a = 0 junk branch cannot make the statement easier), 1/nmin with nmin >= 3, and a/(sqrt3 nmin - 1) with positive denominator."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "justification": "Real.sqrt 3, Real.log (Real.sqrt 3) and Real.log 2 all have positive arguments; (2:R)^(b/a) is rpow with positive base. No junk branch reached."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "justification": "nmin % 2 = 1 is the parity test \"nmin odd\" (and the odd/even filters inside cycleOddCount/cycleEvenCount)."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.paper_prop5_cycle_ineq",
+      "justification": "False positive (empty details): every subtraction in the statement (sqrt3 - 2^(b/a), sqrt3 nmin - 1, a log sqrt3 - b log 2) is in R; there is no Nat subtraction."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "justification": "All divisions are real with literal positive denominators: 176251/222404, 1/12000000000, 222404/(sqrt3 * 12000000000 - 1)."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "justification": "Real.sqrt 3, Real.log (Real.sqrt 3), Real.log 2 have positive arguments; rpow base 2 positive. Both mediant inequalities confirmed numerically at 80 digits."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "justification": "(T^[i] 31) % 2 = 1 counts odd steps of the 31-orbit; standard parity test."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.paper_prop6_cycle_exclusion",
+      "justification": "False positive (empty details): the flagged subtractions are real-valued (sqrt3 - 2^(...), log differences, sqrt3 * 1.2e10 - 1); no Nat subtraction appears."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "justification": "1 / Real.sqrt 3 is real division; (3n - 1) / 2 is Nat division of an even number (3n - 1 even for odd n, also asserted as a conjunct), hence exact."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "justification": "Real.sqrt 3 has positive argument; no junk value."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "justification": "n % 2 = 1, (T n) % 2 = 1, (3n - 1) % 2 = 0, (3n - 2) % 2 = 1 are standard parity tests."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.paper_thm1_double_odd",
+      "justification": "3n - 1 and 3n - 2 with n odd (n >= 1) give 3n >= 3, so neither subtraction truncates."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "justification": "2 / Real.sqrt 3 and 1 / distToInt(a sqrt3) are real divisions; distToInt(a sqrt3) > 0 because a >= 1 makes a sqrt3 irrational, so the 1/0 = 0 junk branch is never reached."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "justification": "Real.sqrt 3 positive argument; Real.logb 3 is applied to 1/distToInt(a sqrt3) > 0 and 4a >= 4 > 0, so no logb junk branch."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "justification": "(T^[t] n) % 2 = 1 and (T^[i] n0) % 2 = 1 are standard parity tests."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.paper_thm2_no_all_odd",
+      "justification": "a = n0 - 1 with n0 > 1 (a >= 1); k - 1 with k >= 1 in 3^(k-1) and under 2 <= k in the digit-range bound; none truncate."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "FloorRoot3Map.paper_thm4_sqrt2_descent",
+      "justification": "x % 2 = 1 is the standard parity test for \"x odd\"."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorRoot3Map.ternaryDigit",
+      "justification": "m - 1 truncates only at m = 0; every use (paper_thm2_no_all_odd) has 1 <= m, so ternaryDigit x m is the m-th 1-indexed ternary digit."
+    }
+  ],
+  "shipped_source_files": 15,
+  "omitted_internal_source_files": 1
+}

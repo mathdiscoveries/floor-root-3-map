@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "FloorRoot3Map",
+  "name": "floor_root_3_map",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

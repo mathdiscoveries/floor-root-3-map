@@ -4,17 +4,17 @@
   "files": [
     {
       "path": "FloorRoot3Map/fidelity.json",
-      "source_sha256": "72a346e9d0cc8037a5bd73a21923f62f908792e7f9627c1cb31fcd653259502f",
+      "source_sha256": "f71427c5ca39beabe6953c8e656c2fd67fbc6bb3a28d3444a76fa63e7a0d69f0",
       "source_lines": 276,
-      "reader_sha256": "43959f1b57520e245958a6afc891bdfc2d702c0d45db59b6070cf8c0ff87de27",
+      "reader_sha256": "9bf0da1a4165746acf6dea5b997881182104d3ed171e17559333634b4ef0bb6b",
       "reader_lines": 256,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "FloorRoot3Map/receipt.json",
-      "source_sha256": "78293b537326a4113920039e30d40dd5c7b7a61a807e7b0bf82fc752e884726d",
-      "source_lines": 3460,
-      "reader_sha256": "9775dabbb6564d4c92ad0717e7a220105bea9fff258003742f34e4d0f0f01129",
+      "source_sha256": "46d172c6287c83ef72b0bf31312f6fc46a0da8bde14e336d94059eabbc89ebc1",
+      "source_lines": 3462,
+      "reader_sha256": "5dcfc971d86e10f8fe11c41a34305ee86f3fa114e9799e7c7fcf7facf519d036",
       "reader_lines": 2994,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },

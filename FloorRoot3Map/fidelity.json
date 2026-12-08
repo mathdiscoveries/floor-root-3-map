@@ -7,7 +7,7 @@
       "lean_def": "FloorRoot3Map.FloorRoot3UniqueCycle",
       "source_quote": "`{1}` is the unique cycle of `T` (`∀ C : Finset ℕ, IsCycle T C → C = {1}`)",
       "lean_statement_sha256": "6c4d750583cea0ed565a6a957f58697ab3bd299ccbd772590cbdd361ac585df3",
-      "open_citation": "Open: uniqueness of the cycle {1} (equivalently, with global convergence, the floor-sqrt(3) halving map conjecture) is stated as Conjecture 7 of the companion preprint on the floor-sqrt(3) halving map and remains unresolved; it is a member of the generalized Collatz (3x+1) problem class surveyed in J. C. Lagarias, \"The 3x+1 problem and its generalizations\", Amer. Math. Monthly 92 (1985), 3-23, for which no general method settles cycle uniqueness. The formalization proves only partial results (no nontrivial cycle of length < 1192; length >= 398655 for cycles above 5.07e9), not the conjecture."
+      "open_citation": "Open: uniqueness of the cycle {1} is a necessary condition implied by global convergence of the floor-sqrt(3) halving map, whereas cycle uniqueness alone does not exclude divergent orbits; both cycle uniqueness and global convergence remain unresolved in Conjecture 7 of the companion preprint on the floor-sqrt(3) halving map. It is a member of the generalized Collatz (3x+1) problem class surveyed in J. C. Lagarias, \"The 3x+1 problem and its generalizations\", Amer. Math. Monthly 92 (1985), 3-23, for which no general method settles cycle uniqueness or global convergence. The formalization proves only partial results (no nontrivial cycle of length < 1192; length >= 398655 for cycles above 5.07e9), not either conjecture."
     }
   ],
   "claims": [

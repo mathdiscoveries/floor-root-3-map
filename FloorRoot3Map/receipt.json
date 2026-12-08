@@ -1725,7 +1725,6 @@
   },
   "declarations_verified": 163,
   "axioms_stdout_sha256": "fe247341bb2b94e7bd246b1067683d60738de44ad96b26764b41f592f99bd4d6",
-  "axioms_out": "FloorRoot3Map/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2990,5 +2989,6 @@
       }
     }
   },
+  "axioms_out": "FloorRoot3Map/axioms.out",
   "omitted_internal_source_files": 1
 }

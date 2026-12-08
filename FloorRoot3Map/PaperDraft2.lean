@@ -341,11 +341,12 @@ theorem Tround3_le_200_enters_two_cycles :
   rcases h with ⟨r, hr, hhit⟩
   exact ⟨r, hr, isRound3Hit_sound hhit⟩
 
-/-! ## Section 3: Sharpness Witness `(53, 42)` and Open Conjecture Implications -/
+/-! ## Section 3: Scalar-Inequality Feasibility Witness `(53, 42)` and Open Conjecture Implications -/
 
-/-- Sharpness witness for the unconditional `L < 1,192` (`L ≤ 400`) bound: `(a, b) = (53, 42)`
-has length `95 ≤ 400`, obeys `2^(2 * 42) < 3^53`, and satisfies Proposition 5's log inequality
-at `n_min = 29,308` (while `n_min = 29,309` already fails it). -/
+/-- Feasibility witness for the scalar Proposition 5 logarithmic inequality relaxation at
+`n_min = 29,308`: `(a, b) = (53, 42)` has sum `95 ≤ 400`, obeys `2^(2 * 42) < 3^53`, and
+satisfies Proposition 5's scalar log inequality at `n_min = 29,308` (whereas `n_min = 29,309`
+fails it; this witnesses tightness of the scalar inequality cutoff, not existence of a cycle). -/
 theorem pair_53_42_survives_prop5 :
     53 + 42 = 95 ∧
     2 ^ (2 * 42) < 3 ^ 53 ∧

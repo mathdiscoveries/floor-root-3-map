@@ -30,8 +30,10 @@ Summary entrypoint re-exposing all flagship 100% unconditional pure-kernel Lean 
    `0 < √3 - 2^(b/a) < 1 / n_min`, and `0 < a ln(√3) - b ln 2 < a / (√3 n_min - 1)`.
 6. **Proposition 6 (`main_unconditional_cycle_exclusion`, `main_conditional_cycle_length_bound`):**
    Unconditional exclusion of every non-trivial cycle of length `L < 1,192` (hence `L ≤ 400`),
-   and conditional length lower bound `L ≥ 398,655` given `n_min > 1.2 × 10^10` (sharp at
-   `(a, b) = (222,404, 176,251)`).
+   and conditional length lower bound `L ≥ 398,655` given `n_min > 1.2 × 10^10` (with
+   `(a, b) = (222,404, 176,251)` surviving the scalar Proposition 5 inequality relaxation at
+   `n_min = 1.2 × 10^10`; this witnesses feasibility of the numerical relaxation, not existence
+   of an actual cycle of `T`).
 7. **Conjecture 7 (`FloorRoot3Conjecture`, `FloorRoot3UniqueCycle`):** Faithful formal
    statements of the unsettled global convergence conjecture (NOT claimed proved).
 -/
@@ -115,8 +117,9 @@ theorem main_unconditional_cycle_exclusion :
 
 /-- **Main Proposition 6B (Conditional Cycle Length Lower Bound `L ≥ 398,655`):**
 every non-trivial cycle `C ≠ {1}` with `n_min > 1.2 × 10^10` (indeed even `n_min ≥ 5.07 × 10^9`)
-has length `C.card ≥ 398,655`, and `(a, b) = (222,404, 176,251)` of length `398,655` is the
-sharp surviving pair under Proposition 5 at `n_min = 1.2 × 10^10`. -/
+has length `C.card ≥ 398,655`, and the mediant pair `(a, b) = (222,404, 176,251)` of sum
+`398,655` survives the scalar Proposition 5 inequality relaxation at `n_min = 1.2 × 10^10`
+(demonstrating feasibility of the scalar inequality bound, not existence of a cycle of `T`). -/
 theorem main_conditional_cycle_length_bound :
     (∀ C : Finset ℕ, IsCycle T C → C ≠ {1} → (∀ x ∈ C, 12000000000 < x) → 398655 ≤ C.card) ∧
     (222404 + 176251 = 398655 ∧

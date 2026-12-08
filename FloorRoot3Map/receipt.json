@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "FloorRoot3Map/Verify.lean",
-  "declarations_verified": 163,
-  "axioms_stdout_sha256": "fe247341bb2b94e7bd246b1067683d60738de44ad96b26764b41f592f99bd4d6",
+  "print_axioms_statements": 163,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -559,6 +558,1174 @@
       "FloorRoot3Map.FloorRoot3UniqueCycle"
     ]
   },
+  "target": "FloorRoot3Map",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "FloorRoot3Map/Sanity.lean",
+  "source_files": 15,
+  "sources_sha256": "7dd2e671bf045dbfce7650bfa0662b752847ffeb7938ae17f67a3bc8630a01e5",
+  "per_file_sha256": {
+    "FloorRoot3Map.lean": "aa5bfb0e2b34c35658ae6253b8503cceb0b191776a7982f6fefee81859d44bfd",
+    "FloorRoot3Map/BlockBound.lean": "b3e5f8119d91c2ee1954e115ec4c5afa75ba2771639147b621d700eaf9d3c1d2",
+    "FloorRoot3Map/CycleExclusion.lean": "7d7ccdb06faa8156751df8e5686f081605a0436c24112710158c5158c58806fe",
+    "FloorRoot3Map/CycleIneq.lean": "ee92eda3f868e625d52019d08e386ee5dd364a32cd7b0004d0713d4b4c83c3f0",
+    "FloorRoot3Map/Defs.lean": "57c58d5ffe10b41811cdeb83de79807f36f4e959e39dd72e17e47f6c42329d7d",
+    "FloorRoot3Map/DescentSweep.lean": "cc08d5af85d85c28f182c21e23f6de8083f8480c0472dd9986fb585a003d07af",
+    "FloorRoot3Map/DoubleOdd.lean": "5a000fadf8b3c7e2d3616c44a2340f51cdc10c9fe523a075d80b5b9733aec42c",
+    "FloorRoot3Map/Main.lean": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
+    "FloorRoot3Map/NoAllOdd.lean": "af91ba152e2eb9f1ffd96edbf1eed775647a1fee65ec873200e8cfeac6cc0b50",
+    "FloorRoot3Map/PaperDraft2.lean": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
+    "FloorRoot3Map/Sanity.lean": "8d27694b7c8c1bd252aa287bc182d9c0c6695378528fa2b696acdfa722d9acdd",
+    "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
+    "FloorRoot3Map/Verify.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
+    "FloorRoot3Map/VerifyDraft2.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
+    "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b"
+  },
+  "inputs_sha256": {
+    "FloorRoot3Map/Verify.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
+    "FloorRoot3Map.lean": "aa5bfb0e2b34c35658ae6253b8503cceb0b191776a7982f6fefee81859d44bfd",
+    "FloorRoot3Map/BlockBound.lean": "b3e5f8119d91c2ee1954e115ec4c5afa75ba2771639147b621d700eaf9d3c1d2",
+    "FloorRoot3Map/CycleExclusion.lean": "7d7ccdb06faa8156751df8e5686f081605a0436c24112710158c5158c58806fe",
+    "FloorRoot3Map/CycleIneq.lean": "ee92eda3f868e625d52019d08e386ee5dd364a32cd7b0004d0713d4b4c83c3f0",
+    "FloorRoot3Map/Defs.lean": "57c58d5ffe10b41811cdeb83de79807f36f4e959e39dd72e17e47f6c42329d7d",
+    "FloorRoot3Map/DescentSweep.lean": "cc08d5af85d85c28f182c21e23f6de8083f8480c0472dd9986fb585a003d07af",
+    "FloorRoot3Map/DoubleOdd.lean": "5a000fadf8b3c7e2d3616c44a2340f51cdc10c9fe523a075d80b5b9733aec42c",
+    "FloorRoot3Map/Main.lean": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
+    "FloorRoot3Map/NoAllOdd.lean": "af91ba152e2eb9f1ffd96edbf1eed775647a1fee65ec873200e8cfeac6cc0b50",
+    "FloorRoot3Map/PaperDraft2.lean": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
+    "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
+    "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8"
+  },
+  "per_file_code_signatures": {
+    "FloorRoot3Map.lean": {
+      "code_sha256": "49ada62fa64880d0247952519e588a05e9e949719c572acf20055d7f9c644b56",
+      "code_lines": 12,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/BlockBound.lean": {
+      "code_sha256": "c3f89129e4a292b73f6a78b88715f48694cda4e2fc7d5615c381927985ef4494",
+      "code_lines": 365,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "mod_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "mod_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "mod_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/CycleExclusion.lean": {
+      "code_sha256": "bd475b761747318e33747df45668fcf32f66ee57bf7e270cdf2af50d06096d83",
+      "code_lines": 411,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "mod_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "mod_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "mod_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          381,
+          false,
+          "decl_doc"
+        ],
+        [
+          387,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/CycleIneq.lean": {
+      "code_sha256": "82a89c5d2454642db7a1ebcb9085dbb781a7c63439361b33a4baacf271759d84",
+      "code_lines": 344,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "mod_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "mod_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/Defs.lean": {
+      "code_sha256": "5c75b17ad12752d6b2547453c5316d354ccce62bd8e73012390adef0ee5874e1",
+      "code_lines": 493,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "mod_doc"
+        ],
+        [
+          267,
+          false,
+          "mod_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "mod_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "mod_doc"
+        ],
+        [
+          431,
+          false,
+          "mod_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          433,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/DescentSweep.lean": {
+      "code_sha256": "f6ffc7ef4802ba5eb5c204cda7d9133f4aa969b44abbe42b0e07902509d77a9c",
+      "code_lines": 223,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "mod_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/DoubleOdd.lean": {
+      "code_sha256": "647f26ceceebee67fd15adb6925631e6a787ab3f6b4659e3d12c46cfbeff608c",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/Main.lean": {
+      "code_sha256": "43babd3201608f280ae8cbc031f5e4291957362f60b4db7a38a1a3da25aeea9d",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/NoAllOdd.lean": {
+      "code_sha256": "2ce0742b11bc31cf36fc445fa3a69f317d65f435a7d08eb619d6ec8f81155da3",
+      "code_lines": 385,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "mod_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/PaperDraft2.lean": {
+      "code_sha256": "2e792068b03e6128f0576de66369a1bb4e97fe4cb644abaa914529ce3e6df7de",
+      "code_lines": 482,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "mod_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "mod_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          359,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/Sanity.lean": {
+      "code_sha256": "0843e944a4e6f70758a9414ed845d961f237b554db8ef679824599fcbb2c6ed4",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/Sqrt2Descent.lean": {
+      "code_sha256": "bca21125ce10259f45ad51bd2fcb0dbd30ea723f576b04ad1943c32f2b54c484",
+      "code_lines": 279,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/Verify.lean": {
+      "code_sha256": "5144ee9a52ccebc0b855a8b106e7c69a964d6480b908b240cbbf3d564a8a2f52",
+      "code_lines": 165,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/VerifyDraft2.lean": {
+      "code_sha256": "5144ee9a52ccebc0b855a8b106e7c69a964d6480b908b240cbbf3d564a8a2f52",
+      "code_lines": 165,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorRoot3Map/WorkedOrbits.lean": {
+      "code_sha256": "1d01656e431557e2300a6b714e56611ada47cd30698ef01f6c866b7cdaeab495",
+      "code_lines": 648,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "mod_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          454,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "mod_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          535,
+          false,
+          "decl_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          557,
+          false,
+          "decl_doc"
+        ],
+        [
+          567,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          587,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "mod_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          610,
+          false,
+          "decl_doc"
+        ],
+        [
+          631,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+    "lakefile.toml": "f8e95170c1e3fbacb8252027c14253d39194e466729aa2ec9ab9eea2b7dc638a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "FloorRoot3MapSanity.paper_thm1_double_odd_nonvacuous",
+      "FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond",
+      "FloorRoot3MapSanity.T_pos",
+      "FloorRoot3MapSanity.T_neg",
+      "FloorRoot3MapSanity.F_pos",
+      "FloorRoot3MapSanity.F_neg",
+      "FloorRoot3MapSanity.T_ceil3_pos",
+      "FloorRoot3MapSanity.T_ceil3_neg",
+      "FloorRoot3MapSanity.T_round3_pos",
+      "FloorRoot3MapSanity.T_round3_neg",
+      "FloorRoot3MapSanity.isCycle_pos",
+      "FloorRoot3MapSanity.isCycle_neg",
+      "FloorRoot3MapSanity.distToInt_pos",
+      "FloorRoot3MapSanity.distToInt_neg",
+      "FloorRoot3MapSanity.ternaryDigit0_pos",
+      "FloorRoot3MapSanity.ternaryDigit0_neg",
+      "FloorRoot3MapSanity.ternaryDigit_pos",
+      "FloorRoot3MapSanity.ternaryDigit_neg",
+      "FloorRoot3MapSanity.isBlock_pos",
+      "FloorRoot3MapSanity.isBlock_neg",
+      "FloorRoot3MapSanity.blockNext_pos",
+      "FloorRoot3MapSanity.blockNext_neg",
+      "FloorRoot3MapSanity.hasConsecutiveBlocks_pos",
+      "FloorRoot3MapSanity.hasConsecutiveBlocks_neg",
+      "FloorRoot3MapSanity.cycleOdd_pos",
+      "FloorRoot3MapSanity.cycleOdd_neg",
+      "FloorRoot3MapSanity.cycleEven_pos",
+      "FloorRoot3MapSanity.cycleEven_neg",
+      "FloorRoot3MapSanity.cycleOddCount_pos",
+      "FloorRoot3MapSanity.cycleOddCount_neg",
+      "FloorRoot3MapSanity.cycleEvenCount_pos",
+      "FloorRoot3MapSanity.cycleEvenCount_neg",
+      "FloorRoot3MapSanity.ceil3CycleNodes_pos",
+      "FloorRoot3MapSanity.ceil3CycleNodes_neg",
+      "FloorRoot3MapSanity.round3CycleNodes_pos",
+      "FloorRoot3MapSanity.round3CycleNodes_neg"
+    ],
+    "nonvacuous_witnesses": 1,
+    "positive_tests": 19,
+    "negative_tests": 16,
+    "errors": []
+  },
+  "conditional_on_open_problem": {
+    "class": "conditional-on-open-problem",
+    "claims": [
+      {
+        "claim_id": "C5",
+        "lean_theorem": "FloorRoot3Map.paper_prop5_cycle_ineq",
+        "conditional_witness": "FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond",
+        "open_problem": "FloorRoot3Map.FloorRoot3UniqueCycle",
+        "kernel_bound": true
+      }
+    ],
+    "open_problems": [
+      {
+        "lean_def": "FloorRoot3Map.FloorRoot3UniqueCycle",
+        "statement": "∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C = {1}",
+        "statement_sha256": "6c4d750583cea0ed565a6a957f58697ab3bd299ccbd772590cbdd361ac585df3"
+      }
+    ]
+  },
+  "declarations_verified": 163,
+  "axioms_stdout_sha256": "fe247341bb2b94e7bd246b1067683d60738de44ad96b26764b41f592f99bd4d6",
+  "axioms_out": "FloorRoot3Map/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1822,1172 +2989,6 @@
         "proposition": "∃ (C : Finset ℕ) (_ : FloorRoot3Map.IsCycle FloorRoot3Map.T C) (_ : C ≠ {1}), True"
       }
     }
-  },
-  "target": "FloorRoot3Map",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "FloorRoot3Map/Sanity.lean",
-  "source_files": 15,
-  "sources_sha256": "95354c31f5078b0f684850bb2c49c9c22438f3f6db5703b00ff6f7ca1e6457f5",
-  "per_file_sha256": {
-    "FloorRoot3Map.lean": "aa5bfb0e2b34c35658ae6253b8503cceb0b191776a7982f6fefee81859d44bfd",
-    "FloorRoot3Map/BlockBound.lean": "b3e5f8119d91c2ee1954e115ec4c5afa75ba2771639147b621d700eaf9d3c1d2",
-    "FloorRoot3Map/CycleExclusion.lean": "7d7ccdb06faa8156751df8e5686f081605a0436c24112710158c5158c58806fe",
-    "FloorRoot3Map/CycleIneq.lean": "ee92eda3f868e625d52019d08e386ee5dd364a32cd7b0004d0713d4b4c83c3f0",
-    "FloorRoot3Map/Defs.lean": "57c58d5ffe10b41811cdeb83de79807f36f4e959e39dd72e17e47f6c42329d7d",
-    "FloorRoot3Map/DescentSweep.lean": "8c3d3e9fb8ae2cd916ccdc3dff5bb7cf4cd935eca3c8654e97e39527f30169db",
-    "FloorRoot3Map/DoubleOdd.lean": "5a000fadf8b3c7e2d3616c44a2340f51cdc10c9fe523a075d80b5b9733aec42c",
-    "FloorRoot3Map/Main.lean": "9f0df68021b4671b5dd40b7e9e43c3ec103e8cbb670afb8e4958b8df30f5e15e",
-    "FloorRoot3Map/NoAllOdd.lean": "af91ba152e2eb9f1ffd96edbf1eed775647a1fee65ec873200e8cfeac6cc0b50",
-    "FloorRoot3Map/PaperDraft2.lean": "cfc351288825e6594f53268f68216febfcd8a688060389bf3fde955f66844aa7",
-    "FloorRoot3Map/Sanity.lean": "9f887a7f7c6c99beed789e1e47814d1cdd68967d3ace2a43e7c31fd34a54e63f",
-    "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
-    "FloorRoot3Map/Verify.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
-    "FloorRoot3Map/VerifyDraft2.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
-    "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b"
-  },
-  "inputs_sha256": {
-    "FloorRoot3Map/Verify.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
-    "FloorRoot3Map.lean": "aa5bfb0e2b34c35658ae6253b8503cceb0b191776a7982f6fefee81859d44bfd",
-    "FloorRoot3Map/BlockBound.lean": "b3e5f8119d91c2ee1954e115ec4c5afa75ba2771639147b621d700eaf9d3c1d2",
-    "FloorRoot3Map/CycleExclusion.lean": "7d7ccdb06faa8156751df8e5686f081605a0436c24112710158c5158c58806fe",
-    "FloorRoot3Map/CycleIneq.lean": "ee92eda3f868e625d52019d08e386ee5dd364a32cd7b0004d0713d4b4c83c3f0",
-    "FloorRoot3Map/Defs.lean": "57c58d5ffe10b41811cdeb83de79807f36f4e959e39dd72e17e47f6c42329d7d",
-    "FloorRoot3Map/DescentSweep.lean": "8c3d3e9fb8ae2cd916ccdc3dff5bb7cf4cd935eca3c8654e97e39527f30169db",
-    "FloorRoot3Map/DoubleOdd.lean": "5a000fadf8b3c7e2d3616c44a2340f51cdc10c9fe523a075d80b5b9733aec42c",
-    "FloorRoot3Map/Main.lean": "9f0df68021b4671b5dd40b7e9e43c3ec103e8cbb670afb8e4958b8df30f5e15e",
-    "FloorRoot3Map/NoAllOdd.lean": "af91ba152e2eb9f1ffd96edbf1eed775647a1fee65ec873200e8cfeac6cc0b50",
-    "FloorRoot3Map/PaperDraft2.lean": "cfc351288825e6594f53268f68216febfcd8a688060389bf3fde955f66844aa7",
-    "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
-    "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8"
-  },
-  "per_file_code_signatures": {
-    "FloorRoot3Map.lean": {
-      "code_sha256": "49ada62fa64880d0247952519e588a05e9e949719c572acf20055d7f9c644b56",
-      "code_lines": 12,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/BlockBound.lean": {
-      "code_sha256": "c3f89129e4a292b73f6a78b88715f48694cda4e2fc7d5615c381927985ef4494",
-      "code_lines": 365,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "mod_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "mod_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "mod_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ],
-        [
-          234,
-          false,
-          "decl_doc"
-        ],
-        [
-          283,
-          false,
-          "decl_doc"
-        ],
-        [
-          311,
-          false,
-          "decl_doc"
-        ],
-        [
-          325,
-          false,
-          "decl_doc"
-        ],
-        [
-          334,
-          false,
-          "decl_doc"
-        ],
-        [
-          340,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/CycleExclusion.lean": {
-      "code_sha256": "bd475b761747318e33747df45668fcf32f66ee57bf7e270cdf2af50d06096d83",
-      "code_lines": 411,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          203,
-          false,
-          "decl_doc"
-        ],
-        [
-          208,
-          false,
-          "mod_doc"
-        ],
-        [
-          208,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "mod_doc"
-        ],
-        [
-          243,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          313,
-          false,
-          "decl_doc"
-        ],
-        [
-          316,
-          false,
-          "mod_doc"
-        ],
-        [
-          316,
-          false,
-          "decl_doc"
-        ],
-        [
-          381,
-          false,
-          "decl_doc"
-        ],
-        [
-          387,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/CycleIneq.lean": {
-      "code_sha256": "82a89c5d2454642db7a1ebcb9085dbb781a7c63439361b33a4baacf271759d84",
-      "code_lines": 344,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "mod_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          160,
-          false,
-          "decl_doc"
-        ],
-        [
-          213,
-          false,
-          "mod_doc"
-        ],
-        [
-          213,
-          false,
-          "decl_doc"
-        ],
-        [
-          228,
-          false,
-          "decl_doc"
-        ],
-        [
-          325,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/Defs.lean": {
-      "code_sha256": "5c75b17ad12752d6b2547453c5316d354ccce62bd8e73012390adef0ee5874e1",
-      "code_lines": 493,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "mod_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "mod_doc"
-        ],
-        [
-          267,
-          false,
-          "mod_doc"
-        ],
-        [
-          267,
-          false,
-          "decl_doc"
-        ],
-        [
-          306,
-          false,
-          "mod_doc"
-        ],
-        [
-          306,
-          false,
-          "decl_doc"
-        ],
-        [
-          308,
-          false,
-          "decl_doc"
-        ],
-        [
-          384,
-          false,
-          "mod_doc"
-        ],
-        [
-          431,
-          false,
-          "mod_doc"
-        ],
-        [
-          431,
-          false,
-          "decl_doc"
-        ],
-        [
-          432,
-          false,
-          "decl_doc"
-        ],
-        [
-          433,
-          false,
-          "decl_doc"
-        ],
-        [
-          434,
-          false,
-          "decl_doc"
-        ],
-        [
-          439,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/DescentSweep.lean": {
-      "code_sha256": "f6ffc7ef4802ba5eb5c204cda7d9133f4aa969b44abbe42b0e07902509d77a9c",
-      "code_lines": 223,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "mod_doc"
-        ],
-        [
-          193,
-          false,
-          "decl_doc"
-        ],
-        [
-          202,
-          false,
-          "decl_doc"
-        ],
-        [
-          220,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/DoubleOdd.lean": {
-      "code_sha256": "647f26ceceebee67fd15adb6925631e6a787ab3f6b4659e3d12c46cfbeff608c",
-      "code_lines": 114,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/Main.lean": {
-      "code_sha256": "43babd3201608f280ae8cbc031f5e4291957362f60b4db7a38a1a3da25aeea9d",
-      "code_lines": 68,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/NoAllOdd.lean": {
-      "code_sha256": "2ce0742b11bc31cf36fc445fa3a69f317d65f435a7d08eb619d6ec8f81155da3",
-      "code_lines": 385,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          28,
-          false,
-          "mod_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "mod_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          215,
-          false,
-          "mod_doc"
-        ],
-        [
-          223,
-          false,
-          "decl_doc"
-        ],
-        [
-          265,
-          false,
-          "decl_doc"
-        ],
-        [
-          356,
-          false,
-          "decl_doc"
-        ],
-        [
-          371,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/PaperDraft2.lean": {
-      "code_sha256": "2e792068b03e6128f0576de66369a1bb4e97fe4cb644abaa914529ce3e6df7de",
-      "code_lines": 482,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "mod_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ],
-        [
-          264,
-          false,
-          "decl_doc"
-        ],
-        [
-          273,
-          false,
-          "mod_doc"
-        ],
-        [
-          273,
-          false,
-          "decl_doc"
-        ],
-        [
-          297,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          309,
-          false,
-          "mod_doc"
-        ],
-        [
-          309,
-          false,
-          "decl_doc"
-        ],
-        [
-          318,
-          false,
-          "decl_doc"
-        ],
-        [
-          339,
-          false,
-          "decl_doc"
-        ],
-        [
-          352,
-          false,
-          "decl_doc"
-        ],
-        [
-          359,
-          false,
-          "decl_doc"
-        ],
-        [
-          371,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/Sanity.lean": {
-      "code_sha256": "0843e944a4e6f70758a9414ed845d961f237b554db8ef679824599fcbb2c6ed4",
-      "code_lines": 96,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/Sqrt2Descent.lean": {
-      "code_sha256": "bca21125ce10259f45ad51bd2fcb0dbd30ea723f576b04ad1943c32f2b54c484",
-      "code_lines": 279,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "mod_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          250,
-          false,
-          "mod_doc"
-        ],
-        [
-          250,
-          false,
-          "decl_doc"
-        ],
-        [
-          274,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/Verify.lean": {
-      "code_sha256": "5144ee9a52ccebc0b855a8b106e7c69a964d6480b908b240cbbf3d564a8a2f52",
-      "code_lines": 165,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/VerifyDraft2.lean": {
-      "code_sha256": "5144ee9a52ccebc0b855a8b106e7c69a964d6480b908b240cbbf3d564a8a2f52",
-      "code_lines": 165,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorRoot3Map/WorkedOrbits.lean": {
-      "code_sha256": "1d01656e431557e2300a6b714e56611ada47cd30698ef01f6c866b7cdaeab495",
-      "code_lines": 648,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          166,
-          false,
-          "mod_doc"
-        ],
-        [
-          166,
-          false,
-          "decl_doc"
-        ],
-        [
-          317,
-          false,
-          "decl_doc"
-        ],
-        [
-          454,
-          false,
-          "decl_doc"
-        ],
-        [
-          484,
-          false,
-          "decl_doc"
-        ],
-        [
-          524,
-          false,
-          "mod_doc"
-        ],
-        [
-          524,
-          false,
-          "decl_doc"
-        ],
-        [
-          535,
-          false,
-          "decl_doc"
-        ],
-        [
-          546,
-          false,
-          "decl_doc"
-        ],
-        [
-          557,
-          false,
-          "decl_doc"
-        ],
-        [
-          567,
-          false,
-          "decl_doc"
-        ],
-        [
-          575,
-          false,
-          "decl_doc"
-        ],
-        [
-          587,
-          false,
-          "decl_doc"
-        ],
-        [
-          603,
-          false,
-          "mod_doc"
-        ],
-        [
-          603,
-          false,
-          "decl_doc"
-        ],
-        [
-          610,
-          false,
-          "decl_doc"
-        ],
-        [
-          631,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
-    "lakefile.toml": "f8e95170c1e3fbacb8252027c14253d39194e466729aa2ec9ab9eea2b7dc638a"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "FloorRoot3MapSanity.paper_thm1_double_odd_nonvacuous",
-      "FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond",
-      "FloorRoot3MapSanity.T_pos",
-      "FloorRoot3MapSanity.T_neg",
-      "FloorRoot3MapSanity.F_pos",
-      "FloorRoot3MapSanity.F_neg",
-      "FloorRoot3MapSanity.T_ceil3_pos",
-      "FloorRoot3MapSanity.T_ceil3_neg",
-      "FloorRoot3MapSanity.T_round3_pos",
-      "FloorRoot3MapSanity.T_round3_neg",
-      "FloorRoot3MapSanity.isCycle_pos",
-      "FloorRoot3MapSanity.isCycle_neg",
-      "FloorRoot3MapSanity.distToInt_pos",
-      "FloorRoot3MapSanity.distToInt_neg",
-      "FloorRoot3MapSanity.ternaryDigit0_pos",
-      "FloorRoot3MapSanity.ternaryDigit0_neg",
-      "FloorRoot3MapSanity.ternaryDigit_pos",
-      "FloorRoot3MapSanity.ternaryDigit_neg",
-      "FloorRoot3MapSanity.isBlock_pos",
-      "FloorRoot3MapSanity.isBlock_neg",
-      "FloorRoot3MapSanity.blockNext_pos",
-      "FloorRoot3MapSanity.blockNext_neg",
-      "FloorRoot3MapSanity.hasConsecutiveBlocks_pos",
-      "FloorRoot3MapSanity.hasConsecutiveBlocks_neg",
-      "FloorRoot3MapSanity.cycleOdd_pos",
-      "FloorRoot3MapSanity.cycleOdd_neg",
-      "FloorRoot3MapSanity.cycleEven_pos",
-      "FloorRoot3MapSanity.cycleEven_neg",
-      "FloorRoot3MapSanity.cycleOddCount_pos",
-      "FloorRoot3MapSanity.cycleOddCount_neg",
-      "FloorRoot3MapSanity.cycleEvenCount_pos",
-      "FloorRoot3MapSanity.cycleEvenCount_neg",
-      "FloorRoot3MapSanity.ceil3CycleNodes_pos",
-      "FloorRoot3MapSanity.ceil3CycleNodes_neg",
-      "FloorRoot3MapSanity.round3CycleNodes_pos",
-      "FloorRoot3MapSanity.round3CycleNodes_neg"
-    ],
-    "nonvacuous_witnesses": 1,
-    "positive_tests": 19,
-    "negative_tests": 16,
-    "errors": []
-  },
-  "axioms_out": "FloorRoot3Map/axioms.out",
-  "conditional_on_open_problem": {
-    "class": "conditional-on-open-problem",
-    "claims": [
-      {
-        "claim_id": "C5",
-        "lean_theorem": "FloorRoot3Map.paper_prop5_cycle_ineq",
-        "conditional_witness": "FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond",
-        "open_problem": "FloorRoot3Map.FloorRoot3UniqueCycle",
-        "kernel_bound": true
-      }
-    ],
-    "open_problems": [
-      {
-        "lean_def": "FloorRoot3Map.FloorRoot3UniqueCycle",
-        "statement": "∀ (C : Finset ℕ), FloorRoot3Map.IsCycle FloorRoot3Map.T C → C = {1}",
-        "statement_sha256": "6c4d750583cea0ed565a6a957f58697ab3bd299ccbd772590cbdd361ac585df3"
-      }
-    ]
   },
   "omitted_internal_source_files": 1
 }

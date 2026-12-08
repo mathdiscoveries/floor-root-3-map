@@ -6,7 +6,7 @@
     }
   ],
   "title": "Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map (Lean 4 Formalization)",
-  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 6/6 proved main results (100%) and all 6/6 proved abstract claims (100%) with zero external certificates (6 compared headline theorems in Challenge.lean / Solution.lean; 163/163 audited public declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only): double-odd step identity T(T(n)) in {3n - 1, 3n - 2}; absence of non-trivial all-odd orbits and base-3 odd-run bound k < log_3(4a) + 1; exact bound of at most 4 consecutive (3v - 1)-halving blocks, sharp and minimal at v = 1,793; complete global convergence to the unique cycle {1} for the companion floor-sqrt(2) map F; cycle-product and logarithmic inequalities for any non-trivial cycle C != {1}; and pure-kernel verification of convergence for 1 <= n <= 29,697, worked orbits, sibling rounding cycles (T_ceil3, T_round3) for 1 <= n <= 200, unconditional non-trivial cycle exclusion L < 1,192 (hence L <= 400), and conditional lower bound L >= 398,655 whenever n_min >= 5.07 * 10^9, with mediant (222,404, 176,251) surviving both Proposition 5 inequalities at n_min = 1.2 * 10^10. Conjecture 7 (global convergence of every n >= 1 to 1) remains open. Generated and checked by AI research systems. No human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 6/6 proved main results (100%) and all 6/6 proved abstract claims (100%) with zero external certificates (6 compared headline theorems proved in Solution.lean and checked against Challenge.lean, which intentionally holds 6 sorry specification placeholders per the Palomar Comparator interface; 163 public theorems and lemmas explicitly listed in FloorRoot3Map/VerifyDraft2.lean, zero sorry in Solution.lean and library modules, zero native_decide, standard axioms only): double-odd step identity T(T(n)) in {3n - 1, 3n - 2}; absence of non-trivial all-odd orbits and base-3 odd-run bound k < log_3(4a) + 1; exact bound of at most 4 consecutive (3v - 1)-halving blocks, sharp and minimal at v = 1,793; complete global convergence to the unique cycle {1} for the companion floor-sqrt(2) map F; cycle-product and logarithmic inequalities for any non-trivial cycle C != {1}; and pure-kernel verification of convergence for 1 <= n <= 29,697, worked orbits, sibling rounding cycles (T_ceil3, T_round3) for 1 <= n <= 200, unconditional non-trivial cycle exclusion L < 1,192 (hence L <= 400), and conditional lower bound L >= 398,655 whenever n_min >= 5.07 * 10^9, with mediant (222,404, 176,251) surviving both Proposition 5 inequalities at n_min = 1.2 * 10^10. Conjecture 7 (global convergence of every n >= 1 to 1) remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -27,10 +27,10 @@
       "resource_type": "other"
     },
     {
-      "identifier": "10.1007/978-3-031-54968-7_11",
+      "identifier": "https://doi.org/10.1007/978-3-031-54968-7_11",
       "relation": "references",
       "resource_type": "publication-conferencepaper"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI research systems."
+  "notes": "Unrefereed. Generated and checked by AI systems."
 }

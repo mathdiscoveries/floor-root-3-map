@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "FloorRoot3Map",
-  "sources_sha256": "95354c31f5078b0f684850bb2c49c9c22438f3f6db5703b00ff6f7ca1e6457f5",
+  "sources_sha256": "7dd2e671bf045dbfce7650bfa0662b752847ffeb7938ae17f67a3bc8630a01e5",
   "open_problems": [
     {
       "lean_def": "FloorRoot3Map.FloorRoot3UniqueCycle",
@@ -49,7 +49,7 @@
     },
     {
       "claim_id": "C5",
-      "informal_statement": "Conditional on the open cycle-uniqueness problem `FloorRoot3UniqueCycle`, every non-trivial cycle `C ≠ {1}` of `T` (with `a` odd elements, `b` even elements, and least element `n_min`) satisfies `n_min ≥ 3`, `n_min` odd, `a ≥ 1`, `b ≥ 1`, `a + b = |C|`, `2^(2b) < 3^a`, `0 < √3 - 2^(b/a) < 1 / n_min`, and `0 < a log √3 - b log 2 < a / (√3 n_min - 1)`.",
+      "informal_statement": "Every non-trivial cycle `C ≠ {1}` of `T` (with `a` odd elements, `b` even elements, and least element `n_min`) satisfies `n_min ≥ 3`, `n_min` odd, `a ≥ 1`, `b ≥ 1`, `a + b = |C|`, `2^(2b) < 3^a`, `0 < √3 - 2^(b/a) < 1 / n_min`, and `0 < a log √3 - b log 2 < a / (√3 n_min - 1)` (proved unconditionally for every such cycle; non-vacuity of the hypotheses is equivalent to failure of the open cycle-uniqueness problem `FloorRoot3UniqueCycle`).",
       "lean_theorem": "FloorRoot3Map.paper_prop5_cycle_ineq",
       "lean_statement_sha256": "3370babc8674aee1ac5f2d6f7679889347ce24b5195b04a033140478f2a17771",
       "fidelity": "exact",

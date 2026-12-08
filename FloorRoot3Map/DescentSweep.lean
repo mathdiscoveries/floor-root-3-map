@@ -277,8 +277,8 @@ theorem reaches_one_le_29697 : ∀ n : ℕ, 1 ≤ n → n ≤ 29697 → ∃ r : 
         refine ⟨r + s, ?_⟩
         rw [Function.iterate_add_apply, hr]
 
-/-- Immediate specialization to `n ≤ 29,309` (the exact maximum `n_min` allowed by Proposition 5
-for any non-trivial cycle of length `L < 1,192`, and in particular `L ≤ 400`). -/
+/-- Immediate specialization to `n ≤ 29,309` (a sufficient certified upper bound on `n_min`
+under Proposition 5 for any non-trivial cycle of length `L < 1,192`, and in particular `L ≤ 400`). -/
 theorem reaches_one_le_29309 : ∀ n : ℕ, 1 ≤ n → n ≤ 29309 → ∃ r : ℕ, T^[r] n = 1 :=
   fun n hn1 hnle => reaches_one_le_29697 n hn1 (by omega)
 

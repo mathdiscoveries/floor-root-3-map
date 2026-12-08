@@ -13,8 +13,10 @@ import Mathlib.Tactic
 # Sanity and Non-Vacuity Calibration Suite for `FloorRoot3Map`
 
 Self-contained pure-kernel non-vacuity witness, open-problem conditional equivalence
-receipt, and affirmative/negative definition calibration tests bound directly to
-`Challenge.lean` (zero `sorry`, standard axioms only).
+receipt, and affirmative/negative definition calibration tests checking the declarations
+specified in `Challenge.lean` (which intentionally holds 6 `sorry` specification placeholders
+per the Palomar Comparator interface). All theorems in this file, `Solution.lean`, and the
+`FloorRoot3Map` library compile with zero `sorry` and standard axioms only.
 -/
 
 @[expose] public section

@@ -25,6 +25,4 @@ See https://mathdiscoveries.org/results/floor-root-3-map for the companion prepr
 
 ## Prior Work and Antecedents
 
-- **I. Althöfer, M. Hartisch, and T. Zipproth**, *"Analysis of a Collatz Game and Other Variants of the 3n+1 Problem"* (`https://doi.org/10.1007/978-3-031-54968-7_11`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Collatz-like variants and the general convergence conjecture for floor-irrational halving maps (Sec. 1, Sec. 6).
-
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `source_sha256` records reader-copy edits, and `dossier_sha256` records Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts are reissued on each recertification, so their digests can differ from the printed ones.
+- **I. Althöfer, M. Hartisch, T. Zipproth**, *"Analysis of a Collatz Game and Other Variants of the 3n+1 Problem"* ([doi:10.1007/978-3-031-54968-7_11](https://doi.org/10.1007/978-3-031-54968-7_11)) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Collatz-like variants and the general convergence conjecture for floor-irrational halving maps (Sec. 1, Sec. 6).

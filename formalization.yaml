@@ -122,3 +122,5 @@ alignment:
       informal: "Proposition 5: cycle-product and logarithmic inequalities for any non-trivial cycle C != {1}"
     - name: "paper_prop6_cycle_exclusion"
       informal: "Proposition 6: convergence through 29,697, worked orbits, sibling cycles, unconditional exclusion L < 1,192, and conditional lower bound L >= 398,655"
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to I. Althöfer and cited authors in sources."

@@ -1,7 +1,43 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
   "files": [
+    {
+      "path": "FloorRoot3Map/DescentSweep.lean",
+      "source_sha256": "cc08d5af85d85c28f182c21e23f6de8083f8480c0472dd9986fb585a003d07af",
+      "source_lines": 285,
+      "reader_sha256": "cc08d5af85d85c28f182c21e23f6de8083f8480c0472dd9986fb585a003d07af",
+      "reader_lines": 285,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8c3d3e9fb8ae2cd916ccdc3dff5bb7cf4cd935eca3c8654e97e39527f30169db"
+    },
+    {
+      "path": "FloorRoot3Map/Main.lean",
+      "source_sha256": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
+      "source_lines": 132,
+      "reader_sha256": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
+      "reader_lines": 132,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9f0df68021b4671b5dd40b7e9e43c3ec103e8cbb670afb8e4958b8df30f5e15e"
+    },
+    {
+      "path": "FloorRoot3Map/PaperDraft2.lean",
+      "source_sha256": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
+      "source_lines": 593,
+      "reader_sha256": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
+      "reader_lines": 593,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "cfc351288825e6594f53268f68216febfcd8a688060389bf3fde955f66844aa7"
+    },
+    {
+      "path": "FloorRoot3Map/Sanity.lean",
+      "source_sha256": "8d27694b7c8c1bd252aa287bc182d9c0c6695378528fa2b696acdfa722d9acdd",
+      "source_lines": 149,
+      "reader_sha256": "8d27694b7c8c1bd252aa287bc182d9c0c6695378528fa2b696acdfa722d9acdd",
+      "reader_lines": 149,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9f887a7f7c6c99beed789e1e47814d1cdd68967d3ace2a43e7c31fd34a54e63f"
+    },
     {
       "path": "FloorRoot3Map/fidelity.json",
       "source_sha256": "f71427c5ca39beabe6953c8e656c2fd67fbc6bb3a28d3444a76fa63e7a0d69f0",
@@ -14,15 +50,15 @@
       "path": "FloorRoot3Map/receipt.json",
       "source_sha256": "46d172c6287c83ef72b0bf31312f6fc46a0da8bde14e336d94059eabbc89ebc1",
       "source_lines": 3462,
-      "reader_sha256": "5dcfc971d86e10f8fe11c41a34305ee86f3fa114e9799e7c7fcf7facf519d036",
-      "reader_lines": 2994,
+      "reader_sha256": "ddf19ec97f4f7aee4a6affccabe557f63669f49d05b6927d185b95e13941ed82",
+      "reader_lines": 3001,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
       "source_sha256": "40c2700d6b6a54610b3208210b735cad067cd7069af19625eecca39622b342ca",
       "source_lines": 24,
-      "reader_sha256": "97805d1f5a5948259089719b3f525dba91dbd9d8d5b93c84faa05e213c321c62",
+      "reader_sha256": "ed08a10275d28639067c6fbf3cdac5999b515083b6dc310f57989b0a66f8006f",
       "reader_lines": 30,
       "summary": "standalone reader metadata export; reader checksum note added"
     },

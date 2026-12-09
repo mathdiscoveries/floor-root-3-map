@@ -595,7 +595,7 @@
     "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
     "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8"
+    "lake-manifest.json": "85b04a95631bcc2a0339e013a59e71e5d07f1d04a95cf307812f83242add7785"
   },
   "per_file_code_signatures": {
     "FloorRoot3Map.lean": {
@@ -1650,7 +1650,7 @@
   },
   "config_sha256": {
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+    "lake-manifest.json": "85b04a95631bcc2a0339e013a59e71e5d07f1d04a95cf307812f83242add7785",
     "lakefile.toml": "f8e95170c1e3fbacb8252027c14253d39194e466729aa2ec9ab9eea2b7dc638a"
   },
   "allow_native_decide": false,
@@ -2990,5 +2990,12 @@
     }
   },
   "axioms_out": "FloorRoot3Map/axioms.out",
-  "omitted_internal_source_files": 1
+  "omitted_internal_source_files": 1,
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "85b04a95631bcc2a0339e013a59e71e5d07f1d04a95cf307812f83242add7785",
+      "reason": "manifest-name-sync"
+    }
+  }
 }

@@ -22,23 +22,24 @@ project:
 
 classification:
   arxiv: ["math.NT", "math.DS"]
-  msc2020: ["11B83", "11A63", "11Y55", "37P99", "68V20"]
+  msc2020: ["11B83", "11A63", "11Y55", "37P99"]
 
 sources:
   - title: "Structural Bounds and Evidence for the Floor-sqrt(3) Halving Map"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/floor-root-3-map"
+    id: "https://doi.org/10.5281/zenodo.25339005"
     type: paper
-    location: "https://mathdiscoveries.org/results/floor-root-3-map"
+    location: "https://doi.org/10.5281/zenodo.25339005"
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Companion version 3 preprint. Covers all 6/6 proved main results and all 6/6 proved
+      Companion version 4 preprint. Covers all 6/6 proved main results and all 6/6 proved
       abstract claims unconditionally in pure-kernel Lean 4 with zero external certificates
       (6 compared headline theorems in Challenge.lean / Solution.lean / comparator.json; 163
       public theorems and lemmas explicitly listed in FloorRoot3Map/VerifyDraft2.lean). Conjecture 7 remains open.
       No human mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/floor-root-3-map.
   - title: "Analysis of a Collatz Game and Other Variants of the 3n+1 Problem"
     authors:
       - "I. Althöfer"
@@ -54,16 +55,91 @@ sources:
       in this formalization (distinct from the companion paper presenting the
       proof). Collatz-like variants and the general convergence conjecture
       for floor-irrational halving maps (Sec. 1, Sec. 6).
+  - title: "On a Generalization of the 3x+1 Problem"
+    authors:
+      - "F. Mignosi"
+    id: "https://doi.org/10.1006/jnth.1995.1125"
+    type: paper
+    location: "Journal of Number Theory 55(1) (1995), 28-45"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and zbMATH review (Zbl 0837.11011) only; publisher HTTP 403. Ceiling-multiplier halving family ceil(beta*n) on odd n, generalized (3x+1)-conjecture, and Terras-type almost-all descent for transcendental beta in (1,2) and even-denominator rationals."
+  - title: "A Note on Mignosi's Generalization of the (3X+1)-Problem"
+    authors:
+      - "S. Brocco"
+    id: "https://doi.org/10.1006/jnth.1995.1063"
+    type: paper
+    location: "Journal of Number Theory 52(2) (1995), 173-178"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and zbMATH review (Zbl 0820.11007) only; publisher HTTP 403. General shifted floor family T_{alpha,r}(n) = floor(alpha*n + r) (containing T = T_{sqrt(3),0}), Mignosi's generalized (3x+1)-conjecture, and divergent sets for Pisot and Salem multipliers."
+  - title: "The 3x+1 problem: An annotated bibliography (1963-1999)"
+    authors:
+      - "J. C. Lagarias"
+    id: "https://arxiv.org/abs/math/0309224"
+    type: paper
+    location: "arXiv:math/0309224 (2003)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text searched; 3x+1 background and secondary annotations (Mignosi, Brocco, te Riele)."
+  - title: "The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)"
+    authors:
+      - "J. C. Lagarias"
+    id: "https://arxiv.org/abs/math/0608208"
+    type: paper
+    location: "arXiv:math/0608208 (2006)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text searched; prior-work bibliography through 2009."
+  - title: "The 3x+1 Problem: Two Stochastic Models"
+    authors:
+      - "J. C. Lagarias"
+      - "A. Weiss"
+    id: "https://doi.org/10.1214/aoap/1177005779"
+    type: paper
+    location: "The Annals of Applied Probability 2(1) (1992), 229-261"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and secondary summary only; journal text not read. Stochastic excursion-tail heuristic analogy (Sec. 4.2)."
+  - title: "On the '3x+1' problem"
+    authors:
+      - "R. E. Crandall"
+    id: "https://doi.org/10.1090/S0025-5718-1978-0480321-3"
+    type: paper
+    location: "Mathematics of Computation 32(144) (1978), 1281-1292"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Verified via Crossref metadata, Zbl 0395.10013, and Lagarias bibliography; journal full text not read. Classical 3x+1 cycle-product bound method adapted in Propositions 5 and 6."
+  - title: "The 3x+1 problem: new lower bounds on nontrivial cycle lengths"
+    authors:
+      - "S. Eliahou"
+    id: "https://doi.org/10.1016/0012-365X(93)90052-U"
+    type: paper
+    location: "Discrete Mathematics 118(1-3) (1993), 45-56"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Verified via Crossref metadata, Zbl 0786.11012, and Lagarias bibliography; journal full text not read. Continued-fraction cycle-length lower-bound method adapted in Propositions 5 and 6."
+  - title: "Theoretical and computational bounds for m-cycles of the 3n+1-problem"
+    authors:
+      - "J. Simons"
+      - "B. de Weger"
+    id: "https://doi.org/10.4064/aa117-1-3"
+    type: paper
+    location: "Acta Arithmetica 117(1) (2005), 51-70"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Verified via Crossref metadata, Zbl 1136.11019, and Lagarias bibliography II; journal full text not read. Classical m-cycle bounds combining Diophantine inequalities with finite sweeps."
 
 status:
   scope: >-
     All 6 compared headline theorems in comparator.json (and all 163 public theorems and lemmas
     explicitly listed in FloorRoot3Map/VerifyDraft2.lean) compile cleanly under
-    leanprover/lean4:v4.35.0 with Mathlib, zero sorry in Solution.lean and library modules, zero
-    native_decide, and only standard axioms [propext, Classical.choice, Quot.sound]. sorry_count
-    does not count the 6 intentional sorry bodies of statements in Challenge.lean, which
-    Solution.lean proves. Conjecture 7 (FloorRoot3Conjecture / FloorRoot3UniqueCycle) remains
-    explicitly open.
+    leanprover/lean4:v4.35.0 with Mathlib, zero sorry in Solution.lean and the built library
+    modules imported by FloorRoot3Map.lean (an unimported historical Spec.lean scaffold is excluded
+    from the build), zero native_decide, and only standard axioms [propext, Classical.choice,
+    Quot.sound]. sorry_count does not count the 6 intentional sorry bodies of statements in
+    Challenge.lean, which Solution.lean proves. Conjecture 7 (FloorRoot3Conjecture /
+    FloorRoot3UniqueCycle) remains explicitly open.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -73,27 +149,20 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: >-
-        The human author selected the problem scope, verification boundaries, and
-        curation; AI systems performed mathematical discovery, proof construction, Lean 4
-        formalization, and Sanity.lean calibration tests (exact AI model identities are not
-        recorded in this archival metadata); local mechanical checking was performed by the Lean
-        4.35.0 kernel (with Mathlib v4.35.0) and local Comparator checks (Palomar
-        submission-pipeline checking is pending submission).
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization of all 6 proved headline results."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: >-
     None among the 6 proved main results (6/6 unconditional in pure-kernel Lean 4). Conjecture 7
     (FloorRoot3Conjecture and FloorRoot3UniqueCycle) remains open; Proposition 5
     (paper_prop5_cycle_ineq) is proved unconditionally for every non-trivial cycle C != {1},
-    while existence of such a cycle (non-vacuity of its hypotheses) is equivalent to the failure
+    while existence of such a cycle (hypothesis-satisfiability of its hypotheses) is equivalent to the failure
     of the open cycle-uniqueness problem FloorRoot3UniqueCycle (recorded by the sorry-free iff
     receipt FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond).
 
@@ -102,7 +171,7 @@ review:
   reviewers: []
   notes: >-
     Locally checked via Lean 4.35.0 kernel compilation, FloorRoot3Map/VerifyDraft2.lean (163
-    public theorems and lemmas explicitly listed), Sanity.lean non-vacuity and definition
+    public theorems and lemmas explicitly listed), Sanity.lean hypothesis-satisfiability and definition
     calibration tests, and local Comparator checking; mechanical checking and automated editorial
     review in the Palomar submission pipeline are pending submission. No human mathematician has
     yet refereed the proof.
@@ -122,5 +191,3 @@ alignment:
       informal: "Proposition 5: cycle-product and logarithmic inequalities for any non-trivial cycle C != {1}"
     - name: "paper_prop6_cycle_exclusion"
       informal: "Proposition 6: convergence through 29,697, worked orbits, sibling cycles, unconditional exclusion L < 1,192, and conditional lower bound L >= 398,655"
-
-acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to I. Althöfer and cited authors in sources."

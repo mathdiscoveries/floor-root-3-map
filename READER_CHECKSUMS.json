@@ -1,42 +1,14 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
-      "path": "FloorRoot3Map/DescentSweep.lean",
-      "source_sha256": "cc08d5af85d85c28f182c21e23f6de8083f8480c0472dd9986fb585a003d07af",
-      "source_lines": 285,
-      "reader_sha256": "cc08d5af85d85c28f182c21e23f6de8083f8480c0472dd9986fb585a003d07af",
-      "reader_lines": 285,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "8c3d3e9fb8ae2cd916ccdc3dff5bb7cf4cd935eca3c8654e97e39527f30169db"
-    },
-    {
-      "path": "FloorRoot3Map/Main.lean",
-      "source_sha256": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
-      "source_lines": 132,
-      "reader_sha256": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
-      "reader_lines": 132,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "9f0df68021b4671b5dd40b7e9e43c3ec103e8cbb670afb8e4958b8df30f5e15e"
-    },
-    {
-      "path": "FloorRoot3Map/PaperDraft2.lean",
-      "source_sha256": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
-      "source_lines": 593,
-      "reader_sha256": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
-      "reader_lines": 593,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "cfc351288825e6594f53268f68216febfcd8a688060389bf3fde955f66844aa7"
-    },
-    {
-      "path": "FloorRoot3Map/Sanity.lean",
-      "source_sha256": "8d27694b7c8c1bd252aa287bc182d9c0c6695378528fa2b696acdfa722d9acdd",
-      "source_lines": 149,
-      "reader_sha256": "8d27694b7c8c1bd252aa287bc182d9c0c6695378528fa2b696acdfa722d9acdd",
-      "reader_lines": 149,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "9f887a7f7c6c99beed789e1e47814d1cdd68967d3ace2a43e7c31fd34a54e63f"
+      "path": ".zenodo.json",
+      "source_sha256": "75aeb8d3584afac91feec82f0e20f8f27bbc851b790e5d69b7936162300f813f",
+      "source_lines": 36,
+      "reader_sha256": "692b301025fabce2c5854a0b017ee4d138d2912306168b11b45c7ca7ca0f66a2",
+      "reader_lines": 71,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "FloorRoot3Map/fidelity.json",
@@ -56,11 +28,19 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "40c2700d6b6a54610b3208210b735cad067cd7069af19625eecca39622b342ca",
-      "source_lines": 24,
-      "reader_sha256": "ed08a10275d28639067c6fbf3cdac5999b515083b6dc310f57989b0a66f8006f",
-      "reader_lines": 30,
-      "summary": "standalone reader metadata export; reader checksum note added"
+      "source_sha256": "efadf75ab541f69730db2583b378e4e717c6113d4dd4ba645918e5d827b90dd4",
+      "source_lines": 33,
+      "reader_sha256": "9eb68356211fb6a4e34398a91be9c4f270706677659b61734a1dc6ac67f38d53",
+      "reader_lines": 35,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "5c4efa53b7dcb1f885657606c342f14c5ef69a89672a0bb2ee243b12f64b6ade",
+      "source_lines": 194,
+      "reader_sha256": "fa7e1f8ba7bd0d3b63d734d4b9f0049a01a8473cd9b7ce486107348abeba77b6",
+      "reader_lines": 193,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "lake-manifest.json",

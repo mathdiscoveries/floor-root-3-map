@@ -10,9 +10,9 @@ public import Challenge
 import Mathlib.Tactic
 
 /-!
-# Sanity and Non-Vacuity Calibration Suite for `FloorRoot3Map`
+# Sanity and Hypothesis-Satisfiability Calibration Suite for `FloorRoot3Map`
 
-Self-contained pure-kernel non-vacuity witness, open-problem conditional equivalence
+Self-contained pure-kernel hypothesis-satisfiability witness, open-problem conditional equivalence
 receipt, and affirmative/negative definition calibration tests checking the declarations
 specified in `Challenge.lean` (which intentionally holds 6 `sorry` specification placeholders
 per the Palomar Comparator interface). All theorems in this file, `Solution.lean`, and the
@@ -25,13 +25,13 @@ namespace FloorRoot3MapSanity
 
 open FloorRoot3Map
 
-/-! ### Non-Vacuity Witness and Open-Problem Conditional Receipt -/
+/-! ### Hypothesis-Satisfiability Witness and Open-Problem Conditional Receipt -/
 
 theorem paper_thm1_double_odd_nonvacuous :
     ∃ (n : ℕ) (_ : n % 2 = 1) (_ : (T n) % 2 = 1), True :=
   ⟨3, rfl, by norm_num [T], trivial⟩
 
-/-- Conditional non-vacuity equivalence receipt for `paper_prop5_cycle_ineq`:
+/-- Conditional hypothesis-satisfiability equivalence receipt for `paper_prop5_cycle_ineq`:
 a non-trivial cycle `C ≠ {1}` of `T` exists if and only if the open cycle-uniqueness
 problem `FloorRoot3UniqueCycle` fails. -/
 theorem paper_prop5_cycle_ineq_cond :

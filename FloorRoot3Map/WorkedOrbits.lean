@@ -703,8 +703,10 @@ theorem companion_F_orbit_11 :
     (xs := [11, 15, 21, 29, 41, 57, 80, 40, 20, 10, 5, 7, 9, 12, 6, 3, 4, 2, 1]) (by decide)
   exact ⟨htr, htr 9 (by decide), htr 18 (by decide)⟩
 
-/-- Sibling ceiling-`√3` map (`T_ceil3`, OEIS A264789) has four cycles with least members
-`1, 3, 19, 37` and lengths `2, 2, 18, 9`. -/
+/-- Four certified cycles of the sibling ceiling-`√3` map (`T_ceil3`, OEIS A264789) with
+least members `1, 3, 19, 37` and lengths `2, 2, 18, 9`; `Tceil3_le_200_enters_four_cycles`
+proves that every start `1 ≤ n ≤ 200` enters one of these four cycles (exhaustiveness is
+certified on `1..200`, not globally). -/
 theorem sibling_ceil3_cycles :
     let c1 : List ℕ := [1, 2]
     let c3 : List ℕ := [3, 6]
@@ -727,8 +729,10 @@ theorem sibling_ceil3_cycles :
   exact ⟨⟨h1.1, h1.2, by decide⟩, ⟨h3.1, h3.2, by decide⟩,
     ⟨h19.1, h19.2, by decide⟩, ⟨h37.1, h37.2, by decide⟩⟩
 
-/-- Sibling round-to-nearest-`√3` map (`T_round3`) has two cycles with least members `1, 49`
-and lengths `2, 52`. -/
+/-- Two certified cycles of the sibling round-to-nearest-`√3` map (`T_round3`) with least
+members `1, 49` and lengths `2, 52`; `Tround3_le_200_enters_two_cycles` proves that every start
+`1 ≤ n ≤ 200` enters one of these two cycles (exhaustiveness is certified on `1..200`, not
+globally). -/
 theorem sibling_round3_cycles :
     let r1 : List ℕ := [1, 2]
     let r49 : List ℕ :=

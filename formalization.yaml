@@ -11,7 +11,8 @@ project:
     consecutive (3v - 1)-halving blocks, sharp and minimal at v = 1,793; (4) global convergence
     to the unique cycle {1} for the companion floor-sqrt(2) map F; (5) cycle-product and
     logarithmic inequalities for any cycle C != {1}; and (6) convergence for 1 <= n <= 29,697,
-    worked orbits, sibling rounding cycles (T_ceil3, T_round3), unconditional cycle exclusion
+    first hitting times for 7, 9, 11, 17, 27, 31, selected 31-orbit statistics, companion F-iterates
+    of 11, four T_ceil3 and two T_round3 cycles reached from 1..200, unconditional cycle exclusion
     L < 1,192, and conditional lower bound L >= 398,655 for n_min >= 5.07 * 10^9. Conjecture 7
     stays open. Unrefereed. https://mathdiscoveries.org/results/floor-root-3-map
   authors:
@@ -149,14 +150,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization of all 6 proved headline results."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: >-
     None among the 6 proved main results (6/6 unconditional in pure-kernel Lean 4). Conjecture 7
@@ -190,4 +191,4 @@ alignment:
     - name: "paper_prop5_cycle_ineq"
       informal: "Proposition 5: cycle-product and logarithmic inequalities for any non-trivial cycle C != {1}"
     - name: "paper_prop6_cycle_exclusion"
-      informal: "Proposition 6: convergence through 29,697, worked orbits, sibling cycles, unconditional exclusion L < 1,192, and conditional lower bound L >= 398,655"
+      informal: "Proposition 6: convergence through 29,697, first hitting times for 7, 9, 11, 17, 27, 31, selected 31-orbit statistics, two companion F-iterates of 11, four T_ceil3 and two T_round3 cycles reached from 1..200, unconditional exclusion L < 1,192, and conditional lower bound L >= 398,655"

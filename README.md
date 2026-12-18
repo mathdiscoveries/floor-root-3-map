@@ -11,7 +11,7 @@ Pure-kernel Lean 4 (`v4.35.0` + Mathlib) formalization of *Structural Bounds and
 3. `paper_thm3_block_bound` — sharp bound of at most 4 consecutive `(3v - 1)`-halving blocks, minimal at `1,793`.
 4. `paper_thm4_sqrt2_descent` — global convergence and unique cycle `{1}` for the companion floor-`√2` map `F`.
 5. `paper_prop5_cycle_ineq` — product and logarithmic inequalities for any non-trivial cycle `C ≠ {1}` (proved unconditionally for every such cycle; existence of a non-trivial cycle witnessing hypothesis-satisfiability is equivalent to the failure of the open cycle-uniqueness problem `FloorRoot3UniqueCycle`, recorded by `FloorRoot3MapSanity.paper_prop5_cycle_ineq_cond`).
-6. `paper_prop6_cycle_exclusion` — exhaustive convergence through `29,697`, worked orbits, sibling cycles (`T_ceil3`, `T_round3`), unconditional cycle exclusion `L < 1,192`, and conditional bound `L ≥ 398,655` for `n_min ≥ 5.07 × 10^9`.
+6. `paper_prop6_cycle_exclusion` — exhaustive convergence through `29,697`, first hitting times for `7, 9, 11, 17, 27, 31`, selected `31`-orbit statistics, two companion `F`-iterates of `11` (fuller orbit traces and intermediate peaks such as peak `116` for `27` are proved in `FloorRoot3Map/WorkedOrbits.lean`), four `T_ceil3` and two `T_round3` cycles reached by every start `1..200`, unconditional cycle exclusion `L < 1,192`, and conditional bound `L ≥ 398,655` for `n_min ≥ 5.07 × 10^9`.
 
 Conjecture 7 (`FloorRoot3Conjecture` / `FloorRoot3UniqueCycle`) remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 

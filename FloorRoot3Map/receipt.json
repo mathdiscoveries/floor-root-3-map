@@ -540,9 +540,10 @@
     },
     "errors": [],
     "nonvacuity_counts": {
-      "witnessed": 5,
+      "witnessed": 1,
       "conditional-on-open-problem": 1,
-      "unbound": 0
+      "unbound": 0,
+      "inapplicable": 4
     },
     "conditional_claims": [
       {
@@ -562,7 +563,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "FloorRoot3Map/Sanity.lean",
   "source_files": 15,
-  "sources_sha256": "7dd2e671bf045dbfce7650bfa0662b752847ffeb7938ae17f67a3bc8630a01e5",
+  "sources_sha256": "f5887dcc7502117342a27f5cd37ab8107fd7e1dc044fef10b60223ba3dd25f37",
   "per_file_sha256": {
     "FloorRoot3Map.lean": "aa5bfb0e2b34c35658ae6253b8503cceb0b191776a7982f6fefee81859d44bfd",
     "FloorRoot3Map/BlockBound.lean": "b3e5f8119d91c2ee1954e115ec4c5afa75ba2771639147b621d700eaf9d3c1d2",
@@ -574,11 +575,11 @@
     "FloorRoot3Map/Main.lean": "bbed98b2b3937559b4016d1dd116e97934513d327fe922642676581db82efab1",
     "FloorRoot3Map/NoAllOdd.lean": "af91ba152e2eb9f1ffd96edbf1eed775647a1fee65ec873200e8cfeac6cc0b50",
     "FloorRoot3Map/PaperDraft2.lean": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
-    "FloorRoot3Map/Sanity.lean": "8d27694b7c8c1bd252aa287bc182d9c0c6695378528fa2b696acdfa722d9acdd",
+    "FloorRoot3Map/Sanity.lean": "ae1db1c6adf27ad76eff7ad809d4e7fb65c428687541f690d44b19adf3644db3",
     "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
     "FloorRoot3Map/Verify.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
     "FloorRoot3Map/VerifyDraft2.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
-    "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b"
+    "FloorRoot3Map/WorkedOrbits.lean": "5b4d22bf9f792fbe942f5462b0809583e2807a98331537bd486436c4e0ecf7b9"
   },
   "inputs_sha256": {
     "FloorRoot3Map/Verify.lean": "c2a925113f13522921f85e46dbf98a1400ae878e282259e91b735a0768ffb27d",
@@ -593,7 +594,7 @@
     "FloorRoot3Map/NoAllOdd.lean": "af91ba152e2eb9f1ffd96edbf1eed775647a1fee65ec873200e8cfeac6cc0b50",
     "FloorRoot3Map/PaperDraft2.lean": "cbd7c0ee82dd492cef17ba378ba5372f2885c7c7d691a172af7294bc286e709e",
     "FloorRoot3Map/Sqrt2Descent.lean": "973ea158399dca96c2381c7df0e40d34bc58bf44abcca5a5345768dfa558b14e",
-    "FloorRoot3Map/WorkedOrbits.lean": "f37b1d642a139415e997b3d71e1277bab08430bbf53948f928a454fcf3c6165b",
+    "FloorRoot3Map/WorkedOrbits.lean": "5b4d22bf9f792fbe942f5462b0809583e2807a98331537bd486436c4e0ecf7b9",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "85b04a95631bcc2a0339e013a59e71e5d07f1d04a95cf307812f83242add7785"
   },

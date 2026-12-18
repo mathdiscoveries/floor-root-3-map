@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "deposit": true,
+  "deposited": [],
+  "files": {
+    "findings/floor-root-3-map/lean/Challenge.lean": {
+      "after_sha256": "221fe3b1876dfc086c4672c0d656347a7aeb2cb78b584d5510f7e336a786912c",
+      "before_sha256": "221fe3b1876dfc086c4672c0d656347a7aeb2cb78b584d5510f7e336a786912c"
+    },
+    "findings/floor-root-3-map/lean/FloorRoot3Map/Spec.lean": {
+      "after_sha256": "a00a2f94e1b707797b3a91ef0abe0420bb4063b69ae6e0e1fdad6e641f327f82",
+      "before_sha256": "a00a2f94e1b707797b3a91ef0abe0420bb4063b69ae6e0e1fdad6e641f327f82"
+    },
+    "findings/floor-root-3-map/lean/comparator.json": {
+      "after_sha256": "51cb8314e3a85ffa42b803a6240c688d409f2c9ed63870bbe2d32a28610addc1",
+      "before_sha256": "51cb8314e3a85ffa42b803a6240c688d409f2c9ed63870bbe2d32a28610addc1"
+    },
+    "findings/floor-root-3-map/lean/sources/claims.md": {
+      "after_sha256": "98066a35501dc2823207e36524072cbe5b44a4210d8002ba4cd58271895a809c",
+      "before_sha256": "98066a35501dc2823207e36524072cbe5b44a4210d8002ba4cd58271895a809c"
+    }
+  },
+  "finished": "2026-12-18T19:32:18Z",
+  "finished_epoch": 1797622338.7982368,
+  "paper_sources": {},
+  "role": "auditor",
+  "schema": "seat_provenance/1",
+  "seat_family": "gpt",
+  "started": "2026-12-18T19:24:29Z",
+  "started_epoch": 1797621869.05825,
+  "statement_unchanged": true,
+  "targets": [
+    "findings/floor-root-3-map/lean"
+  ],
+  "workdir": "auditor-r2"
+}

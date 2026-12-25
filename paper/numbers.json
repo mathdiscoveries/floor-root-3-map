@@ -1,0 +1,633 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "worked_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "worked_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "worked_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "worked_17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "worked_27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "worked_31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "worked_31_details",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "small_starts_40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "double_odd_census",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_runs_200001",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_runs_ternary_prefixes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "block_ratio_alg",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "block_chain_1793",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "block_census_4m",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sqrt2_orbit_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sqrt2_census_100k",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "local_sweep_100k",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sibling_cycles_200",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cycle_excl_1192",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cycle_excl_ext",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mut_ceil",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mut_float64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_dbl",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "block_window_decimals",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parse_drift_out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parse_excursions_out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "excursion_dev_15",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "checks_table_rows": "Worked orbits \\& $n \\le 40$ & $n \\in [1, 40]$ & $7$ ($8$), $9$ ($12$, peak $74$), $11$ ($7$), $31$ ($89$, peak $3{,}836$); others $\\le 21$ & Lean~4 \\\\\nLocal convergence sweep & all $n \\le 29{,}697$ & Every $n \\in [1, 29{,}697]$ reaches $1$ (29 binary chunks) & Lean~4 \\\\\nSibling cycles ($\\lfloor\\cdot\\rfloor, \\lceil\\cdot\\rceil, \\mathrm{round}$) & all $n \\le 200$ & Floor: $\\{1\\}$; ceil: $4$ cycles; round: $2$ cycles (len $2, 52$) & Lean~4 \\\\\nUnconditional cycle exclusion & all $a + b < 1{,}192$ & $n_{\\min} \\le 29{,}309$ (Farey $42/53, 485/612$); $\\{1\\}$ unique ($L < 1{,}192$) & Lean~4 \\\\\nConditional cycle bound & $n_{\\min} \\ge 5.07 \\times 10^9$ & $L \\ge 398{,}655$; $(222{,}404, 176{,}251)$ survives~\\eqref{eq:cycle-ineq} at $n_{\\min} = 1.2 \\times 10^{10}$ & Lean~4 \\\\\n\\midrule\nDouble-odd census (Thm.~\\ref{thm:double-odd}) & odd $n \\le 10^6$, $T(n)$ odd & $250{,}005$ pairs: $144{,}339$ ($3n-1$), $105{,}666$ ($3n-2$), $0$ other & Local replay \\\\\nOdd-run census (Thm.~\\ref{thm:no-all-odd}) & odd $n \\in [3, 200{,}001]$ & $21{,}133$ runs ($k \\ge 1$), $0$ violations; max $20$ odd at $81{,}091$ & Local replay \\\\\n$3v - 1$ block census (Thm.~\\ref{thm:block-bound}) & odd $v \\le 4 \\times 10^6$ & $1{,}422{,}649$ / $494{,}016$ / $72{,}669$ / $9{,}693$ / $973$ / $0$ ($0..5$ blocks) & Local replay \\\\\nExtended local sweep & odd $n \\in [3, 10^5]$ & First descent: $523{,}820$ steps, max $535$, peak $3.27 \\times 10^{16}$ ($67{,}469$); all $n \\le 10^5$ reach $1$ by induction & Local replay \\\\\n\\midrule\nExternal C/GMP sweeps & all $n \\le 2 \\times 10^{10}$ & Every $n \\le 1.3 \\times 10^{10}$ \\& blind $2 \\times 10^{10}$ reach $1$; peak $2.4 \\times 10^{31}$ & External C/GMP \\\\\nAimed \\& random large starts & $18{,}184$ to $10^{300}$; $1{,}600$ to $160$d & All reach $1$; longest aimed $19{,}784$ steps; $0$ unresolved & External GMP \\\\"
+  },
+  "values": {
+    "big_exact": {
+      "auxiliary": false,
+      "key": "big_exact",
+      "note": "",
+      "ratio": null,
+      "raw": "17320508075688774",
+      "tex": "17{,}320{,}508{,}075{,}688{,}774",
+      "word": null
+    },
+    "big_float": {
+      "auxiliary": false,
+      "key": "big_float",
+      "note": "",
+      "ratio": null,
+      "raw": "17320508075688772",
+      "tex": "17{,}320{,}508{,}075{,}688{,}772",
+      "word": null
+    },
+    "block_L_dec": {
+      "auxiliary": false,
+      "key": "block_L_dec",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.488",
+      "tex": "-0.488",
+      "word": null
+    },
+    "block_U_dec": {
+      "auxiliary": false,
+      "key": "block_U_dec",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.155",
+      "tex": "-0.155",
+      "word": null
+    },
+    "block_d3_dec": {
+      "auxiliary": false,
+      "key": "block_d3_dec",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.557",
+      "tex": "-0.557",
+      "word": null
+    },
+    "blocks_c0": {
+      "auxiliary": false,
+      "key": "blocks_c0",
+      "note": "",
+      "ratio": null,
+      "raw": "1422649",
+      "tex": "1{,}422{,}649",
+      "word": null
+    },
+    "blocks_c1": {
+      "auxiliary": false,
+      "key": "blocks_c1",
+      "note": "",
+      "ratio": null,
+      "raw": "494016",
+      "tex": "494{,}016",
+      "word": "four hundred ninety-four thousand sixteen"
+    },
+    "blocks_c2": {
+      "auxiliary": false,
+      "key": "blocks_c2",
+      "note": "",
+      "ratio": null,
+      "raw": "72669",
+      "tex": "72{,}669",
+      "word": "seventy-two thousand six hundred sixty-nine"
+    },
+    "blocks_c3": {
+      "auxiliary": false,
+      "key": "blocks_c3",
+      "note": "",
+      "ratio": null,
+      "raw": "9693",
+      "tex": "9{,}693",
+      "word": "nine thousand six hundred ninety-three"
+    },
+    "blocks_c4": {
+      "auxiliary": false,
+      "key": "blocks_c4",
+      "note": "",
+      "ratio": null,
+      "raw": "973",
+      "tex": "973",
+      "word": "nine hundred seventy-three"
+    },
+    "blocks_c5": {
+      "auxiliary": false,
+      "key": "blocks_c5",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "crit_pairs_1191": {
+      "auxiliary": false,
+      "key": "crit_pairs_1191",
+      "note": "",
+      "ratio": null,
+      "raw": "1189",
+      "tex": "1{,}189",
+      "word": "one thousand one hundred eighty-nine"
+    },
+    "dbl_m1": {
+      "auxiliary": false,
+      "key": "dbl_m1",
+      "note": "",
+      "ratio": null,
+      "raw": "144339",
+      "tex": "144{,}339",
+      "word": "one hundred forty-four thousand three hundred thirty-nine"
+    },
+    "dbl_m1_pct": {
+      "auxiliary": false,
+      "key": "dbl_m1_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "57.7",
+      "tex": "57.7",
+      "word": null
+    },
+    "dbl_m2": {
+      "auxiliary": false,
+      "key": "dbl_m2",
+      "note": "",
+      "ratio": null,
+      "raw": "105666",
+      "tex": "105{,}666",
+      "word": "one hundred five thousand six hundred sixty-six"
+    },
+    "dbl_m2_pct": {
+      "auxiliary": false,
+      "key": "dbl_m2_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "42.3",
+      "tex": "42.3",
+      "word": null
+    },
+    "dbl_total": {
+      "auxiliary": false,
+      "key": "dbl_total",
+      "note": "",
+      "ratio": null,
+      "raw": "250005",
+      "tex": "250{,}005",
+      "word": "two hundred fifty thousand five"
+    },
+    "drift_collatz": {
+      "auxiliary": false,
+      "key": "drift_collatz",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.1408",
+      "tex": "-0.1408",
+      "word": null
+    },
+    "drift_phase_chain": {
+      "auxiliary": false,
+      "key": "drift_phase_chain",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.080036",
+      "tex": "-0.080036",
+      "word": null
+    },
+    "drift_sqrt2": {
+      "auxiliary": false,
+      "key": "drift_sqrt2",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.2282",
+      "tex": "-0.2282",
+      "word": null
+    },
+    "drift_sqrt3": {
+      "auxiliary": false,
+      "key": "drift_sqrt3",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.0800",
+      "tex": "-0.0800",
+      "word": null
+    },
+    "drop_step_31": {
+      "auxiliary": false,
+      "key": "drop_step_31",
+      "note": "",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "drop_val_31": {
+      "auxiliary": false,
+      "key": "drop_val_31",
+      "note": "",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "even_31": {
+      "auxiliary": false,
+      "key": "even_31",
+      "note": "",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "excursion_dev_pct": {
+      "auxiliary": false,
+      "key": "excursion_dev_pct",
+      "note": "",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "max_other_40": {
+      "auxiliary": false,
+      "key": "max_other_40",
+      "note": "",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "odd_31": {
+      "auxiliary": false,
+      "key": "odd_31",
+      "note": "",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "odd_run_first_k9": {
+      "auxiliary": false,
+      "key": "odd_run_first_k9",
+      "note": "",
+      "ratio": null,
+      "raw": "59363",
+      "tex": "59{,}363",
+      "word": "fifty-nine thousand three hundred sixty-three"
+    },
+    "odd_run_longest_len": {
+      "auxiliary": false,
+      "key": "odd_run_longest_len",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "odd_run_longest_start": {
+      "auxiliary": false,
+      "key": "odd_run_longest_start",
+      "note": "",
+      "ratio": null,
+      "raw": "81091",
+      "tex": "81{,}091",
+      "word": "eighty-one thousand ninety-one"
+    },
+    "odd_runs_count": {
+      "auxiliary": false,
+      "key": "odd_runs_count",
+      "note": "",
+      "ratio": null,
+      "raw": "21133",
+      "tex": "21{,}133",
+      "word": "twenty-one thousand one hundred thirty-three"
+    },
+    "odd_share_sqrt3": {
+      "auxiliary": false,
+      "key": "odd_share_sqrt3",
+      "note": "",
+      "ratio": null,
+      "raw": "0.493",
+      "tex": "0.493",
+      "word": null
+    },
+    "peak_11": {
+      "auxiliary": false,
+      "key": "peak_11",
+      "note": "",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "peak_31": {
+      "auxiliary": false,
+      "key": "peak_31",
+      "note": "",
+      "ratio": null,
+      "raw": "3836",
+      "tex": "3{,}836",
+      "word": "three thousand eight hundred thirty-six"
+    },
+    "peak_7": {
+      "auxiliary": false,
+      "key": "peak_7",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "peak_9": {
+      "auxiliary": false,
+      "key": "peak_9",
+      "note": "",
+      "ratio": null,
+      "raw": "74",
+      "tex": "74",
+      "word": "seventy-four"
+    },
+    "peak_step_31": {
+      "auxiliary": false,
+      "key": "peak_step_31",
+      "note": "",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "sqrt2_e0": {
+      "auxiliary": false,
+      "key": "sqrt2_e0",
+      "note": "",
+      "ratio": null,
+      "raw": "24998",
+      "tex": "24{,}998",
+      "word": "twenty-four thousand nine hundred ninety-eight"
+    },
+    "sqrt2_e1": {
+      "auxiliary": false,
+      "key": "sqrt2_e1",
+      "note": "",
+      "ratio": null,
+      "raw": "10357",
+      "tex": "10{,}357",
+      "word": "ten thousand three hundred fifty-seven"
+    },
+    "sqrt2_e2": {
+      "auxiliary": false,
+      "key": "sqrt2_e2",
+      "note": "",
+      "ratio": null,
+      "raw": "14644",
+      "tex": "14{,}644",
+      "word": "fourteen thousand six hundred forty-four"
+    },
+    "sqrt2_max_j": {
+      "auxiliary": false,
+      "key": "sqrt2_max_j",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "sqrt2_starts": {
+      "auxiliary": false,
+      "key": "sqrt2_starts",
+      "note": "",
+      "ratio": null,
+      "raw": "49999",
+      "tex": "49{,}999",
+      "word": "forty-nine thousand nine hundred ninety-nine"
+    },
+    "steps_11": {
+      "auxiliary": false,
+      "key": "steps_11",
+      "note": "",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "steps_31": {
+      "auxiliary": false,
+      "key": "steps_31",
+      "note": "",
+      "ratio": null,
+      "raw": "89",
+      "tex": "89",
+      "word": "eighty-nine"
+    },
+    "steps_7": {
+      "auxiliary": false,
+      "key": "steps_7",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "steps_9": {
+      "auxiliary": false,
+      "key": "steps_9",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "sweep100k_longest": {
+      "auxiliary": false,
+      "key": "sweep100k_longest",
+      "note": "",
+      "ratio": null,
+      "raw": "535",
+      "tex": "535",
+      "word": "five hundred thirty-five"
+    },
+    "sweep100k_peak": {
+      "auxiliary": false,
+      "key": "sweep100k_peak",
+      "note": "",
+      "ratio": null,
+      "raw": "32662063434046250",
+      "tex": "32{,}662{,}063{,}434{,}046{,}250",
+      "word": null
+    },
+    "sweep100k_peak_sci": {
+      "auxiliary": false,
+      "key": "sweep100k_peak_sci",
+      "note": "",
+      "ratio": null,
+      "raw": "3.27",
+      "tex": "3.27",
+      "word": null
+    },
+    "sweep100k_start": {
+      "auxiliary": false,
+      "key": "sweep100k_start",
+      "note": "",
+      "ratio": null,
+      "raw": "67469",
+      "tex": "67{,}469",
+      "word": "sixty-seven thousand four hundred sixty-nine"
+    },
+    "sweep100k_steps": {
+      "auxiliary": false,
+      "key": "sweep100k_steps",
+      "note": "",
+      "ratio": null,
+      "raw": "523820",
+      "tex": "523{,}820",
+      "word": "five hundred twenty-three thousand eight hundred twenty"
+    },
+    "unexcl_pairs_1m": {
+      "auxiliary": false,
+      "key": "unexcl_pairs_1m",
+      "note": "",
+      "ratio": null,
+      "raw": "52",
+      "tex": "52",
+      "word": "fifty-two"
+    },
+    "worst_nmin_1191": {
+      "auxiliary": false,
+      "key": "worst_nmin_1191",
+      "note": "",
+      "ratio": null,
+      "raw": "29309",
+      "tex": "29{,}309",
+      "word": "twenty-nine thousand three hundred nine"
+    }
+  }
+}

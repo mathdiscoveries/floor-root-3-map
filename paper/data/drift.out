@@ -1,0 +1,7 @@
+400 random odd starts of 400 bits, 500 steps each, seed 1
+  floor(n x sqrt2)             drift -0.2282 per step, odd share 0.447; quoted: -0.2207 near 10^30 (T8 falsify logs/drift.log)
+  round(n x phi)               drift -0.1869 per step, odd share 0.431; quoted: -0.1876 near 10^30 (T8 falsify logs/drift.log)
+  (3n + 1)/2, Collatz          drift -0.1408 per step, odd share 0.503; quoted: -0.1422 near 10^30 (T8 falsify logs/drift.log)
+  floor(n x sqrt3), this map   drift -0.0800 per step, odd share 0.493; quoted: -0.0773 near 10^30 (T8 falsify logs/drift.log); -0.080036 exact phase chain (R4-6 review)
+  round(n x 6^(1/3))           drift -0.0083 per step, odd share 0.531; quoted: -0.0073 on 4000-bit starts (R3-7 candidates.json)
+wrote drift.png

@@ -5,9 +5,6 @@ These are the programs of the paper, with the files they read and write. The Lea
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
 | `paper/compute.py` | Hermetic exact-integer verifier for the floor-sqrt(3) halving map (Draft 4). | Sections 1, 3, 4, 7 | 2 s |
-| `paper/figures/make_hero.py` | Generate Page-1 wide-banner hero figure at 1:1 print scale (6.5in x 1.62in, 300 DPI). | not named in the text | 1 s |
-| `paper/figures/make_orbits_and_contrast.py` | Generate body figure comparing sqrt(2) vs sqrt(3) orbits and the slow orbit of 31. | not named in the text | 1 s |
-| `paper/figures/make_structural_bounds.py` | Generate structural bounds figure for Theorem 3 (block histogram + 1793 window escape). | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for standalone `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -16,8 +13,8 @@ The paper's list of its claims ties no statement to a program.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib, numpy.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and no other package.
 
 A folder that the paper names is here inside `paper/`: `data/` is `paper/data/`.
 
